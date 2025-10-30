@@ -1,0 +1,11 @@
+export enum DivisionCodes {
+  CHUQUICAMATA_HIDROMETALURGIA = '2',
+  CHUQUICAMATA_SULFURO = '3',
+  MINISTRO_HALES = '4',
+  RADOMIRO_TOMIC = '5',
+  GABRIELA_MISTRAL = '6',
+  EL_SALVADOR = '7',
+  EL_TENIENTE = '8',
+  ANDINA = '9',
+  VENTANAS = ''
+}

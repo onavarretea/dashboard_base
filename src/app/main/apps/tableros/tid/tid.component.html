@@ -1,0 +1,65 @@
+<div class="report">
+  <div class="report__type">
+    <span class="report__title">TABLERO INDICADOR DIVISION <span>{{division | divisionName }}</span></span>
+    <div class="report__controls">
+      <div class="report__granularity">
+        <span class="report__granularity-option" [ngClass]="{'report__granularity-option--active': granularity === 'SEM'}" (click)="setGranularity('SEM')">SEMANAL</span>
+        <span class="report__granularity-option" [ngClass]="{'report__granularity-option--active': granularity === 'MES'}" (click)="setGranularity('MES')">MENSUAL</span>
+        <!-- <span class="report__granularity-option" (click)="navigateToGRMD()">GRMD</span> -->
+      </div>
+        <div class="report__date-picker">
+          <!-- <app-date-pickers [granularity]="granularity" (date)="setDate($event)" (dateDay)="setDateDay($event)"></app-date-pickers> -->
+          <app-new-date-pickers [granularity]="granularity" (date)="setDate($event)" (dateDay)="setDateDay($event)"></app-new-date-pickers>
+        </div>
+      </div>
+  </div>
+
+  <div class="report__content">
+    <div class="report__date-range">
+      <!-- <span class="report__date-range-text">Acumulado mes <span style="font-style: italic;">hasta el {{ getFullDateFromYesterday() }}</span></span> -->
+      <span class="report__date-range-text">Acumulado desde el {{dateArray[0] | date:'dd-MM-yyyy' }} al {{dateArray[1] | date:'dd-MM-yyyy'}}</span>
+      <div class="leyenda">
+        <div class="values">
+          <div class="semaforo-circle semaforo-verde" style="margin-right: 0.5rem;"></div>
+          Desviación &gt;= 0%
+        </div>
+        <div class="values">
+          <div class="semaforo-circle semaforo-amarillo" style="margin-right: 0.5rem;"></div>
+          Desviación -2% &lt;= x &lt; 0%
+        </div>
+        <div class="values">
+          <div class="semaforo-circle semaforo-rojo" style="margin-right: 0.5rem;"></div>
+          Desviación &lt; -2%
+        </div>
+        <div class="values">
+          <div class="semaforo-circle semaforo-azul" style="margin-right: 0.5rem;"></div>
+          Sin datos
+        </div>
+      </div>
+    </div>
+    <div class="report__table-container">
+      <div class="report__table-header">
+        <div class="report__table-header-cell report__table-header-cell--empty"></div>
+        <div class="report__table-header-cell">NOMBRE</div>
+        <div class="report__table-header-cell">CDM</div>
+        <div class="report__table-header-cell">DISP</div>
+        <div class="report__table-header-cell">UTIL</div>
+        <div class="report__table-header-cell">TMEF</div>
+        <div class="report__table-header-cell">TMPR</div>
+      </div>
+
+      <div class="report__table-body">
+        @for (item of treeData; track item; let index = $index) {
+          <app-expanded-table
+            [node]="item"
+            [code]="item.code"
+            [granularity]="granularity"
+            [date]="dateArray"
+            [dateDay]="dateDay"
+            [dataKPIs]="dataKPIs">
+          </app-expanded-table>
+        }
+      </div>
+    </div>
+  </div>
+</div>

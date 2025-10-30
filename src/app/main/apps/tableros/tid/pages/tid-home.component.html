@@ -1,0 +1,14 @@
+<div class="division-maps">
+    <div class="division-container">
+        <h1 class="division-title">Tableros Indicadores Divisionales</h1>
+        <div class="division-card-container">
+            @for (division of divisions; track division) {
+            <div (click)="selectDivision(division.code)" class="division-card">
+                {{ division.title }}
+                <img [class.selected]="division.code === selectedDivision" [src]="division.image" alt="division.title" />
+            </div>
+            }
+        </div>
+    </div>
+    <app-chile-map (selectDivisionEvent)="selectDivision($event)" [division]="selectedDivision"></app-chile-map>
+</div>

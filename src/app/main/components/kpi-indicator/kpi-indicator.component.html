@@ -1,0 +1,25 @@
+<div [ngClass]="containerClass">
+  @if (symbol === 'h') {
+    <span>
+      {{ value | hoursToTime }}
+    </span>
+  } @else {
+    <span>
+      {{ value | roundToTwoDecimals }}{{ symbol }}
+    </span>
+  }
+  @if (delta !== undefined) {
+    <div [ngClass]="deltaClass">
+      <mat-icon>{{ deltaIcon }}</mat-icon>
+      @if (symbol === 'h') {
+        <span>
+          {{ delta | absolute | hoursToTime }}
+        </span>
+      } @else {
+        <span>
+          {{ delta | absolute | roundToTwoDecimals }}{{ symbol }}
+        </span>
+      }
+    </div>
+  }
+</div>

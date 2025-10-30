@@ -1,0 +1,40 @@
+.report-container {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.title-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding: 3rem;
+}
+
+.grmd-date-datepicker {
+    /* Puedes agregar estilos personalizados para el date picker aquí */
+}
+
+app-grmd-table {
+    width: calc(100% - 5rem);
+    margin: 1rem;
+}
+
+
+@media print {
+    .grmd-date-datepicker {
+        display: none !important;
+    }
+
+    .title-container {
+        color: black !important;
+    }
+
+    .exportToExcel {
+        display: none !important;
+    }
+}

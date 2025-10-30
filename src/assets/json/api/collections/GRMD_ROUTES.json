@@ -1,0 +1,38 @@
+[
+  {
+    "ENDPOINT": "/api/collections/GRMD_GROUP_1/",
+    "GRUPO": 1,
+    "collectionId": "mznuc71215qhpez",
+    "collectionName": "GRMD_ROUTES",
+    "created": "2024-08-07 05:07:29.730Z",
+    "id": "uzgcebbrn1myxg0",
+    "updated": "2024-10-21 18:22:08.538Z"
+  },
+  {
+    "ENDPOINT": "/api/collections/GRMD_GROUP_2/",
+    "GRUPO": 2,
+    "collectionId": "mznuc71215qhpez",
+    "collectionName": "GRMD_ROUTES",
+    "created": "2024-08-07 21:17:50.922Z",
+    "id": "x45al19ndlvv4fk",
+    "updated": "2024-10-21 18:22:03.579Z"
+  },
+  {
+    "ENDPOINT": "/api/collections/GRMD_GROUP_3/",
+    "GRUPO": 3,
+    "collectionId": "mznuc71215qhpez",
+    "collectionName": "GRMD_ROUTES",
+    "created": "2024-09-04 20:33:17.454Z",
+    "id": "6cjgqbkotg7hnvy",
+    "updated": "2024-10-21 18:21:57.847Z"
+  },
+  {
+    "ENDPOINT": "/api/collections/GRMD_GROUP_4/",
+    "GRUPO": 4,
+    "collectionId": "mznuc71215qhpez",
+    "collectionName": "GRMD_ROUTES",
+    "created": "2024-09-05 18:06:11.982Z",
+    "id": "5xabivvezgdtrme",
+    "updated": "2024-10-21 18:21:50.543Z"
+  }
+]

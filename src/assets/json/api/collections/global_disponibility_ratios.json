@@ -1,0 +1,142 @@
+[
+  {
+    "CODE": "AR_600060",
+    "MINING_OPERATION": "MOL",
+    "RATIO": "0",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:51:39.314Z",
+    "id": "r6ggefmobixg6o5",
+    "updated": "2024-08-18 04:51:39.314Z"
+  },
+  {
+    "CODE": "AR_300002",
+    "MINING_OPERATION": "MOL",
+    "RATIO": "0.13",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:51:56.364Z",
+    "id": "6chtg0c9tos1urq",
+    "updated": "2024-08-18 04:51:56.364Z"
+  },
+  {
+    "CODE": "AR_800199",
+    "MINING_OPERATION": "MOL",
+    "RATIO": "0.18",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:52:15.097Z",
+    "id": "u5zaxierqyiglef",
+    "updated": "2024-08-18 04:52:15.097Z"
+  },
+  {
+    "CODE": "AR_700002",
+    "MINING_OPERATION": "MOL",
+    "RATIO": "0.32",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:52:31.566Z",
+    "id": "y8zdk51qyel3y7j",
+    "updated": "2024-08-18 04:52:31.566Z"
+  },
+  {
+    "CODE": "AR_200002",
+    "MINING_OPERATION": "MOL",
+    "RATIO": "0.37",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:52:45.126Z",
+    "id": "9ukqb4y1oe39av1",
+    "updated": "2024-08-18 04:52:45.126Z"
+  },
+  {
+    "CODE": "AR_600001",
+    "MINING_OPERATION": "API",
+    "RATIO": "0.001",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:53:21.944Z",
+    "id": "f3yuld40mbd7c4d",
+    "updated": "2024-08-18 04:53:21.944Z"
+  },
+  {
+    "CODE": "AR_100138",
+    "MINING_OPERATION": "API",
+    "RATIO": "0.129",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:53:37.817Z",
+    "id": "6ueg5w66w26dukn",
+    "updated": "2024-08-18 04:53:37.817Z"
+  },
+  {
+    "CODE": "AR_500107",
+    "MINING_OPERATION": "API",
+    "RATIO": "0.345",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:54:00.860Z",
+    "id": "r94b3m3ilsyx2nt",
+    "updated": "2024-08-18 04:54:00.860Z"
+  },
+  {
+    "CODE": "AR_400092",
+    "MINING_OPERATION": "API",
+    "RATIO": "0.516",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:54:18.270Z",
+    "id": "28mznsdfwxd358q",
+    "updated": "2024-08-18 04:54:18.270Z"
+  },
+  {
+    "CODE": "EQ_700049",
+    "MINING_OPERATION": "FUS",
+    "RATIO": "0.07",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:54:48.489Z",
+    "id": "ghf70zjttpjpw97",
+    "updated": "2024-08-18 04:54:48.489Z"
+  },
+  {
+    "CODE": "AR_300095",
+    "MINING_OPERATION": "FUS",
+    "RATIO": "0.15",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:55:00.593Z",
+    "id": "2u2pkghs5bmi7xr",
+    "updated": "2024-08-18 04:55:00.593Z"
+  },
+  {
+    "CODE": "AR_600192",
+    "MINING_OPERATION": "FUS",
+    "RATIO": "0.17",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:55:15.751Z",
+    "id": "lzj0ovmb853tkej",
+    "updated": "2024-08-18 04:55:15.751Z"
+  },
+  {
+    "CODE": "AR_200471",
+    "MINING_OPERATION": "FUS",
+    "RATIO": "0.26",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:55:38.412Z",
+    "id": "8te718mjoqiv0m5",
+    "updated": "2024-10-29 15:28:14.035Z"
+  },
+  {
+    "CODE": "AR_700502",
+    "MINING_OPERATION": "FUS",
+    "RATIO": "0.35",
+    "collectionId": "hnnhbq9r7mwxwml",
+    "collectionName": "global_disponibility_ratios",
+    "created": "2024-08-18 04:55:46.118Z",
+    "id": "zc0b8mvnuxqhvr6",
+    "updated": "2024-08-18 04:55:46.118Z"
+  }
+]

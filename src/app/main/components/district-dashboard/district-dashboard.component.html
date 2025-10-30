@@ -1,0 +1,220 @@
+<div *ngIf="!isView" class="district-dashboard__container">
+  <div class="district-dashboard__header">
+    <h2 class="district-dashboard__title">
+      <span class="district-dashboard__division">
+        {{ division }}
+      </span>
+      <span *ngIf="operation">
+        {{ operation }}
+      </span>
+      <span *ngIf="area">|</span>
+      <span *ngIf="area">
+        {{ area }}
+      </span>
+    </h2>
+    <div class="district-dashboard__datepicker">
+      <app-datepicker></app-datepicker>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="isView" class="district-dashboard__container">
+  <div class="district-dashboard__header">
+    <h2 class="district-dashboard__title">
+      <span class="district-dashboard__division">
+        {{ division }}
+      </span>
+      <span *ngIf="operation">
+        {{ operation }}
+      </span>
+      <span *ngIf="area">|</span>
+      <span *ngIf="area">
+        {{ area }}
+      </span>
+    </h2>
+    <div class="district-dashboard__datepicker">
+      <app-datepicker></app-datepicker>
+    </div>
+  </div>
+  <div *ngIf="!!operationCode" class="district-dashboard__kpi">
+    <div *ngFor="let kpi of kpiCards" class="district-dashboard__kpi-card" [class.loading]="isLoading"
+      [class.selected]="isKpiSelected(kpi.variable)" (click)="selectKpi(kpi.variable)">
+      <ng-container *ngIf="!isLoading; else progressBar">
+        <div class="district-dashboard__kpi-header">
+          <span>
+            {{ kpi.variable | kpiName }}
+          </span>
+          <app-kpi-indicator [symbol]="kpi.variable | kpiSymbol" [value]="kpi.value" [delta]="kpi.delta"
+            size="small"></app-kpi-indicator>
+        </div>
+        <div class="district-dashboard__kpi-chart">
+          <app-simple-line-chart [name]="kpi.variable | kpiName" [color]="kpi.delta | chartColor"
+            [data]="this.currentChart[kpi.variable]"></app-simple-line-chart>
+        </div>
+      </ng-container>
+      <ng-template #progressBar>
+        <div class="district-dashboard__kpi-header">
+          <span>
+            {{ kpi.variable | kpiName }}
+          </span>
+        </div>
+        <div class="district-dashboard__kpi-loading">
+          <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+        </div>
+      </ng-template>
+    </div>
+  </div>
+  <div *ngIf="!!operationCode" class="district-dashboard__chart-container">
+    <div class="district-dashboard__chart-header">
+      <div class="district-dashboard__chart-title">
+        <span *ngFor="let kpi of selectedKpis">
+          {{ kpi | kpiName }}
+        </span>
+      </div>
+      <div class="district-dashboard__chart-granularity">
+        <span (click)="setMonthlyGranularity()" [class.loading]="isLoading" [class.selected]="isMonthGranularity()">
+          Mes
+        </span>
+        <span (click)="setWeeklyGranularity()" [class.loading]="isLoading" [class.selected]="isWeekGranularity()">
+          Semana
+        </span>
+        <span (click)="setDailyGranularity()" [class.loading]="isLoading" [class.selected]="isDayGranularity()">
+          Día
+        </span>
+      </div>
+    </div>
+    <app-area-chart *ngIf="!isLoading; else progressBar" [series]="chartSeries" [max]="selectedKpis[0] | kpiChartMax">
+    </app-area-chart>
+    <ng-template #progressBar>
+      <div class="district-dashboard__chart-loading">
+        <mat-progress-bar *ngIf="isLoading" mode="indeterminate"></mat-progress-bar>
+      </div>
+    </ng-template>
+  </div>
+  <div class="district-dashboard__table-container">
+    <div class="district-dashboard__table-title">
+      Acumulado {{ graphGranularity | graphGranularity }} | Hasta el {{ getFullDateFromYesterday() }}
+    </div>
+    <ng-container *ngIf="!isLoading; else progressBar">
+      <div class="district-dashboard__table">
+        <div *ngFor="let header of tableHeaders">
+          {{ header | uppercase }}
+        </div>
+      </div>
+      <div class="district-dashboard__table">
+        <ng-container *ngFor="let row of areasTable">
+          <div>
+            {{ row.element }}
+          </div>
+          <div>
+            {{ row.detail }}
+          </div>
+          <div>
+            <app-kpi-indicator [symbol]="'DIS' | kpiSymbol" [value]="row.DIS.value"
+              [delta]="row.element !== 'Equipo' ? row.DIS.delta : undefined" size="small"></app-kpi-indicator>
+          </div>
+          <div>
+            <app-kpi-indicator [symbol]="'UTIL' | kpiSymbol" [value]="row.UTIL.value"
+              [delta]="row.element !== 'Equipo' ? row.UTIL.delta : undefined" size="small"></app-kpi-indicator>
+          </div>
+          <div>
+            <app-kpi-indicator [symbol]="'TMEF' | kpiSymbol" [value]="row.TMEF.value"
+              [delta]="row.element !== 'Equipo' ? row.TMEF.delta : undefined" size="small"></app-kpi-indicator>
+          </div>
+          <div>
+            <app-kpi-indicator [symbol]="'TMPR' | kpiSymbol" [value]="row.TMPR.value"
+              [delta]="row.element !== 'Equipo' ? row.TMPR.delta : undefined" size="small"></app-kpi-indicator>
+          </div>
+        </ng-container>
+      </div>
+    </ng-container>
+    <ng-template #progressBar>
+      <div class="district-dashboard__table-loading">
+        <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+      </div>
+    </ng-template>
+  </div>
+  <div class="district-dashboard__table-container">
+    <div *ngIf="isLoading || top10Table.length > 0; else noFaults" class="district-dashboard__table-title">
+      Top 10 fallas | Hasta el {{ getFullDateFromYesterday() }}
+    </div>
+    <ng-template #noFaults>
+      <div class="district-dashboard__table-title-no-data">
+        No se encontraron fallas | Hasta el {{ getFullDateFromYesterday() }}
+      </div>
+    </ng-template>
+    <ng-template [ngIf]="!isLoading && top10Table.length > 0">
+      <div class="district-dashboard__table-fallas">
+        <div *ngFor="let header of top10Headers">
+          {{ header | uppercase }}
+        </div>
+      </div>
+      <div class="district-dashboard__table-fallas">
+        @for(row of top10Table; track row)
+        {
+          <div>
+            {{ $index + 1 }}
+          </div>
+          <div>
+            {{ row.title }}
+          </div>
+          <div>
+            {{ row.duration | hoursToTime }}
+          </div>
+          <div>
+            {{ row.start | date: 'dd-MM-yyyy HH:mm:ss' : 'UTC' }}
+          </div>
+          <div>
+            {{ row.end | date: 'dd-MM-yyyy HH:mm:ss' : 'UTC' }}
+          </div>
+          <div>
+            {{ row.fault }}
+          </div>
+        }
+      </div>
+    </ng-template>
+    <ng-template [ngIf]="isLoading">
+      <div class="district-dashboard__table-loading">
+        <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+      </div>
+    </ng-template>
+  </div>
+  <div class="district-dashboard__table-container">
+    <div *ngIf="isLoading || top10AbiertasTable.length > 0; else noOpenFaults" class="district-dashboard__table-title">
+      Top 10 fallas abiertas | Hasta el {{ getFullDateFromYesterday() }}
+    </div>
+    <ng-template #noOpenFaults>
+      <div class="district-dashboard__table-title-no-data">
+        No se encontraron fallas abiertas | Hasta el {{ getFullDateFromYesterday() }}
+      </div>
+    </ng-template>
+    <ng-template [ngIf]="!isLoading && top10AbiertasTable.length > 0">
+      <div class="district-dashboard__table-abiertas">
+        <div *ngFor="let header of top10AbiertasHeaders">
+          {{ header | uppercase }}
+        </div>
+      </div>
+      <div class="district-dashboard__table-abiertas">
+        <ng-container *ngFor="let row of top10AbiertasTable; let i = index">
+          <div>
+            {{ i + 1 }}
+          </div>
+          <div>
+            {{ row.title }}
+          </div>
+          <div>
+            {{ row.start | date: 'dd-MM-yyyy HH:mm:ss' }}
+          </div>
+          <div>
+            {{ row.fault }}
+          </div>
+        </ng-container>
+      </div>
+    </ng-template>
+    <ng-template [ngIf]="isLoading">
+      <div class="district-dashboard__table-loading">
+        <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+      </div>
+    </ng-template>
+  </div>
+</div>

@@ -1,0 +1,168 @@
+.district-dashboard__container {
+  font-family: 'Roboto';
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: bold;
+
+  .district-dashboard__header {
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    
+    .district-dashboard__title {
+      margin: 0;
+      font-size: 24px;
+      display: flex;
+      gap: 15px;
+
+      .district-dashboard__division {
+        color: #E65408;
+        text-transform: uppercase;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .district-dashboard__kpi-card,
+  .district-dashboard__chart-container,
+  .district-dashboard__table-container {
+    background-color: #1E293B;
+  }
+
+  .district-dashboard__kpi {
+    display: grid;
+    margin-top: 20px;
+    grid-template-columns: repeat(4, minmax(240px, 1fr));
+    gap: 20px;
+    font-weight: bold;
+
+    .district-dashboard__kpi-card {
+      cursor: pointer;
+      border: 2px solid #1E293B;
+      border-radius: 10px;
+
+      &.loading {
+        cursor: default;
+      }
+
+      &.selected {
+        background: rgba(19, 24, 34, 0.75);
+      }
+      
+      .district-dashboard__kpi-header {
+        display: grid;
+        grid-template-columns: 1fr min-content;
+        padding: 10px;
+      }
+
+      .district-dashboard__kpi-chart {
+        height: 60px;
+        margin-bottom: 28px;
+        margin-top: -26px;
+      }
+
+      .district-dashboard__kpi-loading {
+        height: 60px;
+        width: 200px;
+        margin: auto;
+        padding-top: 15px;
+      }
+    }
+  }
+
+  .district-dashboard__chart-container {
+    margin-top: 20px;
+    border-radius: 15px;
+    padding: 20px 25px;
+
+    .district-dashboard__chart-loading {
+      margin-top: 10px;
+    }
+
+    .district-dashboard__chart-header {
+      display: flex;
+      justify-content: space-between;
+
+      .district-dashboard__chart-title > span:nth-of-type(2)::before {
+        content: 'y';
+      }
+
+      .district-dashboard__chart-granularity {
+        color: #94a3b8;
+        font-weight: 500;
+        display: flex;
+        font-size: 12px;
+        gap: 10px;
+        
+        & > span {
+          border-radius: 40px;
+          cursor: pointer;
+          padding: 5px 10px;
+
+          &.loading {
+            cursor: default;
+          }
+
+          &.selected {
+            background-color: #293445;
+            color: #FFFFFF;
+          }
+        }
+      }
+    }
+  }
+
+  .district-dashboard__table-container {
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 30px 20px 0px 20px;
+
+    .district-dashboard__table-loading {
+      height: 40px;
+      padding-top: 15px;
+    }
+
+    .district-dashboard__table-title,
+    .district-dashboard__table-title-no-data {
+      text-transform: uppercase;
+      font-size: 12px;
+      text-align: left;
+    }
+
+    .district-dashboard__table-title-no-data {
+      padding-bottom: 30px;
+    }
+
+    .district-dashboard__table-abiertas {
+      grid-template-columns: 50px 1fr 1fr 2fr;
+    }
+
+    .district-dashboard__table {
+      grid-template-columns: 1fr 2fr repeat(4, 1fr);
+    }
+
+    .district-dashboard__table-fallas {
+      grid-template-columns: 50px 1fr 0.5fr 1fr 1fr 2fr;
+    }
+  
+    .district-dashboard__table,
+    .district-dashboard__table-fallas,
+    .district-dashboard__table-abiertas {
+      display: grid;
+      
+      grid-auto-rows: 60px;
+      max-height: 300px;
+      overflow-y: scroll;
+      
+      & > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        border-bottom: 2px solid #394353;
+      }
+    }
+  }
+}

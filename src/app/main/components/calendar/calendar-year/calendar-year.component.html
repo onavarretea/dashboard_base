@@ -1,0 +1,8 @@
+<mat-form-field>
+  <mat-label>Año</mat-label>
+  <mat-select (selectionChange)="onChangeYear($event)" [value]="getDefaultYear()">
+    @for (year of years; track year) {
+      <mat-option [value]="year">{{year}}</mat-option>
+    }
+  </mat-select>
+</mat-form-field>

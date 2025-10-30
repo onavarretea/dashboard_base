@@ -1,0 +1,14 @@
+.ps {
+  position: relative;
+
+  > .ps__rail-x {
+    // z-index: 1;
+    display: none !important;
+  }
+
+  > .ps__rail-y {
+    // z-index: 1;
+    left: auto !important;
+    display: none !important;
+  }
+}

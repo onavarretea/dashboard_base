@@ -1,0 +1,185 @@
+.division-maps {
+  display: flex;
+  justify-content: space-around;
+
+  .division-card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    grid-auto-rows: 200px;
+    gap: 20px;
+
+    .division-card {
+      user-select: none;
+      font-size: 20px;
+      text-align: center;
+      color: #FFF;
+      font-weight: bold;
+      position: relative;
+      border-radius: 10px;
+      display: grid;
+      overflow: hidden;
+      grid-template-rows: 0.2fr 0.8fr;
+      cursor: pointer;
+      padding-top: 8px;
+
+      &>img {
+        // user-drag: none;
+        user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        -webkit-user-drag: none;
+        -webkit-user-select: none;
+        height: 160px;
+        width: 210px;
+        max-width: 210px;
+        object-fit: cover;
+        object-position: bottom;
+        position: relative;
+        right: 5px;
+        top: 8px;
+        filter: blur(3px);
+        transition: 1s filter ease-out;
+        -webkit-transition: 1s -webkit-filter ease-out;
+        -moz-transition: 1s -moz-filter ease-out;
+        -ms-transition: 1s -ms-filter ease-out;
+        -o-transition: 1s -o-filter ease-out;
+        transition: 0.5s border ease-out;
+
+        &.selected {
+          right: 0;
+          width: 200px;
+          max-width: 200px;
+          border-left: 8px solid transparent;
+          border-right: 8px solid transparent;
+          border-bottom: 12px solid transparent;
+          border-radius: 16px;
+          filter: blur(0);
+        }
+      }
+    }
+
+    $card-count: 8;
+    $colors: #E65408, #4C99BE, #663333, #006DA2, #4C99BE, #EA7535, #105D67, #C33A30;
+
+    @for $i from 1 through $card-count {
+      .division-card:nth-child(#{$i}) {
+        background-color: nth($colors, $i);
+      }
+    }
+
+  }
+
+  .global-charts {
+    display: flex;
+    flex-direction: column;
+
+    .date-header {
+      font-weight: bold;
+      text-transform: uppercase;
+      text-align: center;
+      align-self: end;
+      font-size: 18px;
+      padding: 12px 0;
+      color: white;
+
+      @media screen and (max-width:1366px) {
+        font-size: 14px;
+      }
+
+    }
+
+    .global-chart-card {
+      .global-chart-card-header {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        background-color: #1E293B;
+        color: #FFF;
+        border-radius: 15px 15px 0 0;
+        padding: 10px 25px;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        row-gap: 6px;
+
+        &>img {
+          filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg);
+          max-width: 50px;
+        }
+
+        &>* {
+          justify-self: center;
+        }
+      }
+
+      .chart-container {
+        background-color: #1E293B;
+        margin-bottom: 12px;
+        max-width: 700px;
+        display: flex;
+        flex-direction: row;
+        // position: relative;
+
+        .legend {
+          // position: absolute;
+          // top: 80px;
+          // right: -60px;
+          // width: 200px;
+          // margin-right: 60px;
+          display: flex;
+          gap: 0.5rem;
+          // justify-content: space-evenly;
+          justify-content: flex-start;
+          flex-wrap: wrap;
+          color: #fff;
+          // margin-top: -35px;
+          padding: 0 12px 20px 12px;
+
+          .ratio,
+          .ponderacion {
+            margin-bottom: -2rem !important;
+          }
+
+          .dot {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border-radius: 100%;
+            background-color: #747578;
+
+            &.DRT {
+              background-color: #E65408;
+            }
+
+            &.DCH {
+              background-color: #4C99BE;
+            }
+
+            &.DMH {
+              background-color: #663333;
+            }
+
+            &.DGM {
+              background-color: #006DA2;
+            }
+
+            &.DSAL {
+              background-color: #4C99BE;
+            }
+
+            &.DVE {
+              background-color: #EA7535;
+            }
+
+            &.DAND {
+              background-color: #105D67;
+            }
+
+            &.DTE {
+              background-color: #C33A30;
+            }
+          }
+        }
+      }
+    }
+  }
+}

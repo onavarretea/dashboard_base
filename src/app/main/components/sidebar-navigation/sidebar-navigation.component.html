@@ -1,0 +1,193 @@
+<nav class="sidebar-navigation__navbar">
+  <ul>
+    @for (district of districts.children; track district) {
+    <li class="sidebar-navigation__district">
+      <span>
+        {{ district.value.name }}
+      </span>
+      <ul>
+        @for (division of district.children; track division) {
+        <li class="sidebar-navigation__division" [class.selected]="routeCodes.includes(division.value.code)">
+          <span [routerLink]="buildRoute(division.value.code)">
+            {{ division.value.name }}
+            @if (!!division.children && division.children.length > 0) {
+            <mat-icon>arrow_forward_ios</mat-icon>
+            }
+          </span>
+          <ul>
+            @for (area3 of division.children; track area3) {
+            <li class="sidebar-navigation__operation" [class.selected]="routeCodes.includes(area3.value.code)">
+              <span [routerLink]="buildRoute(division.value.code, area3.value.code)">
+                {{ area3.value.name }}
+                @if (!!area3.children && area3.children.length > 0) {
+                <mat-icon>arrow_forward_ios</mat-icon>
+                }
+              </span>
+              <ul>
+                @for (area4 of area3.children; track area4) {
+                <li class="sidebar-navigation__area4" [class.selected]="routeCodes.includes(area4.value.code)">
+                  <span [routerLink]="buildRoute(
+                    division.value.code,
+                    area3.value.code,
+                    area4.value.code
+                  )">
+                    {{ area4.value.name }}
+                    @if (!!area4.children && area4.children.length > 0) {
+                    <mat-icon>arrow_forward_ios</mat-icon>
+                    }
+                  </span>
+                  <ul>
+                    @for (area5 of area4.children; track area5) {
+                    <li class="sidebar-navigation__area5" [class.selected]="routeCodes.includes(area5.value.code)">
+                      <span [routerLink]="buildRoute(
+                        division.value.code,
+                        area3.value.code,
+                        area4.value.code,
+                        area5.value.code
+                      )">
+                        {{ area5.value.name }}
+                        @if (!!area5.children && area5.children.length > 0) {
+                        <mat-icon>arrow_forward_ios</mat-icon>
+                        }
+                      </span>
+                      <ul>
+                        @for (area6 of area5.children; track area6) {
+                        <li class="sidebar-navigation__area6" [class.selected]="routeCodes.includes(area6.value.code)">
+                          <span [routerLink]="buildRoute(
+                            division.value.code,
+                            area3.value.code,
+                            area4.value.code,
+                            area5.value.code,
+                            area6.value.code
+                          )">
+                            {{ area6.value.name }}
+                            @if (!!area6.children && area6.children.length > 0) {
+                            <mat-icon>arrow_forward_ios</mat-icon>
+                            }
+                          </span>
+                          <ul>
+                            @for (area7 of area6.children; track area7) {
+                            <li class="sidebar-navigation__area7"
+                              [class.selected]="routeCodes.includes(area7.value.code)">
+                              <span [routerLink]="buildRoute(
+                                    division.value.code,
+                                    area3.value.code,
+                                    area4.value.code,
+                                    area5.value.code,
+                                    area6.value.code,
+                                    area7.value.code
+                                  )">
+                                {{ area7.value.name }}
+                                @if (!!area7.children && area7.children.length > 0) {
+                                <mat-icon>arrow_forward_ios</mat-icon>
+                                }
+                              </span>
+                              <ul>
+                                @for (area8 of area7.children; track area8) {
+                                <li class="sidebar-navigation__area8"
+                                  [class.selected]="routeCodes.includes(area8.value.code)">
+                                  <span [routerLink]="buildRoute(
+                                      division.value.code,
+                                      area3.value.code,
+                                      area4.value.code,
+                                      area5.value.code,
+                                      area6.value.code,
+                                      area7.value.code,
+                                      area8.value.code
+                                    )">
+                                    {{ area8.value.name }}
+                                    @if (!!area8.children && area8.children.length > 0) {
+                                    <mat-icon>arrow_forward_ios</mat-icon>
+                                    }
+                                  </span>
+                                  <ul>
+                                    @for (area9 of area8.children; track area9) {
+                                    <li class="sidebar-navigation__area9"
+                                      [class.selected]="routeCodes.includes(area9.value.code)">
+                                      <span [routerLink]="buildRoute(
+                                        division.value.code,
+                                        area3.value.code,
+                                        area4.value.code,
+                                        area5.value.code,
+                                        area6.value.code,
+                                        area7.value.code,
+                                        area8.value.code,
+                                        area9.value.code
+                                      )">
+                                        {{ area9.value.name }}
+                                        @if (!!area9.children && area9.children.length > 0) {
+                                        <mat-icon>arrow_forward_ios</mat-icon>
+                                        }
+                                      </span>
+                                      <ul>
+                                        @for (area10 of area9.children; track area10) {
+                                        <li class="sidebar-navigation__area10"
+                                          [class.selected]="routeCodes.includes(area10.value.code)">
+                                          <span [routerLink]="buildRoute(
+                                          division.value.code,
+                                          area3.value.code,
+                                          area4.value.code,
+                                          area5.value.code,
+                                          area6.value.code,
+                                          area7.value.code,
+                                          area8.value.code,
+                                          area9.value.code,
+                                          area10.value.code
+                                        )">
+                                            {{ area10.value.name }}
+                                            @if (!!area10.children && area10.children.length > 0) {
+                                            <mat-icon>arrow_forward_ios</mat-icon>
+                                            }
+                                          </span>
+                                          <ul>
+                                            @for (area11 of area10.children; track area11) {
+                                            <span class="sidebar-navigation__area11"
+                                              [class.selected]="routeCodes.includes(area11.value.code)">
+                                              <span [routerLink]="buildRoute(
+                                            division.value.code,
+                                            area3.value.code,
+                                            area4.value.code,
+                                            area5.value.code,
+                                            area6.value.code,
+                                            area7.value.code,
+                                            area8.value.code,
+                                            area9.value.code,
+                                            area10.value.code,
+                                            area11.value.code
+                                          )">
+                                                {{ area11.value.name }}
+                                              </span>
+                                            </span>
+                                            }
+                                          </ul>
+                                        </li>
+                                        }
+                                      </ul>
+                                    </li>
+                                    }
+                                  </ul>
+                                </li>
+                                }
+                              </ul>
+                            </li>
+                            }
+                          </ul>
+                        </li>
+                        }
+                      </ul>
+                    </li>
+                    }
+                  </ul>
+                </li>
+                }
+              </ul>
+            </li>
+            }
+          </ul>
+        </li>
+        }
+      </ul>
+    </li>
+    }
+  </ul>
+</nav>

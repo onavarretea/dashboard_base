@@ -1,0 +1,35 @@
+// Import Fuse core library
+@use "@fuse/scss/core";
+// Import app.theme.scss
+@use "app/app.theme";
+@use "../node_modules/ag-grid-community/dist/styles/ag-grid.css";
+@use "../node_modules/ag-grid-community/dist/styles/ag-theme-alpine.css";
+@use "../node_modules/ag-grid-community/dist/styles/ag-theme-alpine-dark.css";
+@use "../node_modules/ag-grid-community/dist/styles/ag-theme-material.css";
+@use "../node_modules/ag-grid-community/dist/styles/ag-theme-balham.css";
+.text-right {
+  text-align: right;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.ag-header-cell-label {
+  text-align: center;
+}
+
+@media print {
+  app-grmd-table {
+    background-color: white !important;
+    transform: scale(.7);
+  }
+
+  app-grmd {
+    background-color: white !important;
+  }
+
+  body, html {
+    background-color: white !important;
+  }
+}

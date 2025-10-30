@@ -1,0 +1,19 @@
+<mat-menu #childMenu="matMenu" [overlapTrigger]="false">
+  @for (child of items; track child) {
+    <!-- Handle branch node menu items -->
+    @if (child.children && child.children.length > 0) {
+      <button mat-menu-item color="primary" [matMenuTriggerFor]="menu.childMenu">
+        <mat-icon>{{child.iconName}}</mat-icon>
+        <ng-container>{{child.displayName}}</ng-container>
+      </button>
+      <menu-item #menu [items]="child.children"></menu-item>
+    }
+    <!-- Handle leaf node menu items -->
+    @if (!child.children || child.children.length === 0) {
+      <button mat-menu-item (click)="alert()">
+        <mat-icon>{{child.iconName}}</mat-icon>
+        <ng-container>{{child.displayName}}</ng-container>
+      </button>
+    }
+  }
+</mat-menu>

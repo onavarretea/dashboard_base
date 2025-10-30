@@ -1,0 +1,12 @@
+
+
+@if (type=='year') {
+  <app-calendar-year  (calendarChanged)="onChangeDate($event)"></app-calendar-year>
+}
+@if (type=='month') {
+  <app-calendar-month (calendarChanged)="onChangeDate($event)"></app-calendar-month>
+}
+@if (type=='day') {
+  <app-calendar-day   (calendarChanged)="onChangeDate($event)"></app-calendar-day>
+}
+

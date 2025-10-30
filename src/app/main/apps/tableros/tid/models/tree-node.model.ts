@@ -1,0 +1,29 @@
+export interface TreeNode {
+    code: string;
+    level: string;
+    name: string;
+    parent: string;
+    position: string;
+    collectionId: string;
+    collectionName: string;
+    created: string;
+    id: string;
+    updated: string;
+    expanded: boolean;
+    CDM?: any;
+    DIS?: any;
+    UTIL?: any;
+    TMEF?: any;
+    TMPR?: any;
+    CDM_PO?: any;
+    DIS_PO?: any;
+    UTIL_PO?: any;
+    TMEF_PO?: any;
+    TMPR_PO?: any;
+    CDM_PAM?: any;
+    DIS_PAM?: any;
+    UTIL_PAM?: any;
+    TMEF_PAM?: any;
+    TMPR_PAM?: any;
+    children?: TreeNode[];
+}

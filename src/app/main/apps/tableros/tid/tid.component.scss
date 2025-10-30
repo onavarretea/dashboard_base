@@ -1,0 +1,157 @@
+.report {
+  background-color: #1a202c;
+  color: white;
+  font-size: 24px;
+  padding: 1.25rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100vw;
+}
+
+.report__type {
+  display: flex;
+  flex-direction: column;
+  margin: 0 3.75rem;
+}
+
+.report__title {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.report__controls {
+  display: flex;
+  justify-content: space-between;
+}
+
+.report__granularity {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.report__granularity-option {
+  color: white;
+  cursor: pointer;
+}
+
+.report__granularity-option:hover,
+.report__granularity-option--active {
+  color: #ecc94b;
+}
+
+.report__date-picker {
+  align-self: flex-end;
+}
+
+.report__content {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  border-radius: 0.375rem;
+  margin: 0 3.75rem;
+}
+
+.report__date-range {
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.report__date-range-text {
+  font-size: 12px;
+}
+
+.report__table-container {
+  overflow-x: hidden;
+  overflow-y: scroll;
+  override-colors: transparent;
+  width: 100%;
+  border-radius: 0.5rem;
+  font-size: 25px;
+  height: calc(100vh - 300px);
+}
+
+.report__table-header {
+  display: grid;
+  grid-template-columns: 0.125fr 1fr 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+  background-color: #2d3748;
+  padding: 0.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: bold;
+}
+
+.report__table-header-cell {
+  /* Add any specific styles for header cells if needed */
+}
+
+.report__table-header-cell--empty {
+  /* Styles for the empty cell if needed */
+}
+
+.report__table-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Additional styles for app-expanded-table component if needed */
+app-expanded-table {
+  /* Add styles here */
+}
+
+/* You might need to add more specific styles based on your design requirements */
+
+
+.leyenda {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+  margin-right: 20px;
+}
+
+::ng-deep .mat-mdc-menu-panel {
+  background-color: #334155 !important;
+  padding: 1rem !important;
+}
+
+.values {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-family: sans-serif;
+  margin-left: 1rem;
+}
+
+.leyenda__title {
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.semaforo-circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: gray;
+}
+
+.semaforo-verde {
+  background-color: #4caf50;
+}
+
+.semaforo-amarillo {
+  background-color: #ffc107;
+}
+
+.semaforo-rojo {
+  background-color: #d32f2f;
+}
+
+.semaforo-azul {
+  background-color: #8ec7f5;
+}

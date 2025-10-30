@@ -1,0 +1,196 @@
+<div class="principal__container">
+  <div class="principal__banner-container">
+    <div class="principal__global-header">Disponibilidad Global Corporativo</div>
+    <div *ngFor="let operation of operations" [ngClass]="operation.operation + ' operation-header'">
+      {{ operation.title }}
+    </div>
+    <div class="principal__banner">
+      <ng-container *ngIf="!isLoadingKpis; else loadingBanner">
+        <div *ngFor="let operation of operations" [ngClass]="'principal__operation ' + operation.operation">
+          <div class="principal__operation-icon">
+            <img [src]="icons[operation.operation]" :alt="'Icono ' + operation.title" />
+          </div>
+          <app-kpi-indicator symbol="%" [value]="operation.globalDisponibility"></app-kpi-indicator>
+          <app-simple-line-chart [name]="operation.title" [color]="0 | chartColor"
+            [data]="operation.globalDisponibilityChart"></app-simple-line-chart>
+        </div>
+      </ng-container>
+      <ng-template #loadingBanner>
+        <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+      </ng-template>
+    </div>
+  </div>
+  <div class="principal__date_header">Acumulado mes | hasta el {{ getFullDateFromYesterday() }}</div>
+  <div class="principal__disponibility-header">Disponibilidad</div>
+  <div class="principal__usage-header">Utilización</div>
+  <div class="principal__tmef-header">TMEF</div>
+  <div class="principal__tmpr-header">TMPR</div>
+  <ng-container *ngFor="let operation of operations; let operationIndex = index">
+    <div [ngClass]="getOperationTitleClass(operationIndex)">
+      {{ operation.title }}
+    </div>
+    <ng-container *ngFor="let division of operation.divisions; let divisionIndex = index">
+      <div class="principal__division" [class.loading]="isLoadingKpis"
+        (click)="selectDivision(operationIndex, divisionIndex)">
+        {{ division.title }}
+      </div>
+      <div class="principal__disponibility">
+        <ng-container *ngIf="!isLoadingKpis; else loadingDis">
+          <app-kpi-indicator symbol="%" [value]="division.kpis.DIS.value"
+            [delta]="division.kpis.DIS.delta"></app-kpi-indicator>
+          <app-simple-line-chart name="Disponibilidad" [color]="division.kpis.DIS.delta | chartColor"
+            [data]="division.charts.DIS.data"></app-simple-line-chart>
+        </ng-container>
+        <ng-template #loadingDis>
+          <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+        </ng-template>
+      </div>
+      <div class="principal__usage">
+        <ng-container *ngIf="!isLoadingKpis; else loadingUso">
+          <app-kpi-indicator symbol="%" [value]="division.kpis.UTIL.value"
+            [delta]="division.kpis.UTIL.delta"></app-kpi-indicator>
+          <app-simple-line-chart name="Utilización" [color]="division.kpis.UTIL.delta | chartColor"
+            [data]="division.charts.UTIL.data"></app-simple-line-chart>
+        </ng-container>
+        <ng-template #loadingUso>
+          <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+        </ng-template>
+      </div>
+      <div class="principal__tmef">
+        <app-kpi-indicator *ngIf="!isLoadingKpis; else loadingTmef" symbol="h" [value]="division.kpis.TMEF.value"
+          [delta]="division.kpis.TMEF.delta"></app-kpi-indicator>
+        <ng-template #loadingTmef>
+          <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+        </ng-template>
+      </div>
+      <div class="principal__tmpr">
+        <app-kpi-indicator *ngIf="!isLoadingKpis; else loadingTmpr" symbol="h" [value]="division.kpis.TMPR.value"
+          [delta]="division.kpis.TMPR.delta"></app-kpi-indicator>
+        <ng-template #loadingTmpr>
+          <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+        </ng-template>
+      </div>
+      <div class="principal__arrow"
+        [class.principal__selected-block]="checkSelectedDivision(operationIndex, divisionIndex)"
+        [class.loading]="isLoadingKpis" (click)="selectDivision(operationIndex, divisionIndex)">
+        <mat-icon>arrow_forward_ios</mat-icon>
+      </div>
+      <div *ngIf="checkSelectedDivision(operationIndex, divisionIndex)" class="principal__mining-operation-details">
+        <div class="principal__areas-container">
+          <div class="principal__area-card" *ngFor="let area of division.areas"
+            [class.selected]="!!selectedArea && selectedArea.code === area" [class.loading]="isLoadingAreas"
+            (click)="selectDivisionArea(area)">
+            <ng-container *ngIf="!isLoadingAreas; else loadingAreas">
+              <div class="principal__area-header">
+                <div class="principal__area-name">
+                  {{ areaKpis[area].title }}
+                </div>
+              </div>
+              <div class="principal__area-chart-comparison">
+                <div>
+                  Disponibilidad
+                </div>
+                <app-simple-line-chart name="Disponibilidad" [color]="areaKpis[area].DIS.card.delta | chartColor"
+                  [data]="areaKpis[area].DIS.data"></app-simple-line-chart>
+              </div>
+              <div class="principal__area-chart-comparison">
+                <div class="principal__area-chart-label-usage">
+                  Utilización
+                </div>
+                <div class="principal__area-chart-usage">
+                  <app-simple-line-chart name="Utilización" [color]="areaKpis[area].UTIL.card.delta | chartColor"
+                    [data]="areaKpis[area].UTIL.data"></app-simple-line-chart>
+                </div>
+              </div>
+              <div class="principal__area-chart-comparison">
+                <div class="principal__area-chart-label-tmef">
+                  TMEF
+                </div>
+                <div class="principal__area-chart-tmef">
+                  <app-simple-line-chart name="TMEF" [color]="areaKpis[area].TMEF.card.delta | chartColor"
+                    [data]="areaKpis[area].TMEF.data"></app-simple-line-chart>
+                </div>
+              </div>
+              <div class="principal__area-chart-comparison">
+                <div class="principal__area-chart-label-tmpr">
+                  TMPR
+                </div>
+                <div class="principal__area-chart-tmpr">
+                  <app-simple-line-chart name="TMPR" [color]="areaKpis[area].TMPR.card.delta | chartColor"
+                    [data]="areaKpis[area].TMPR.data"></app-simple-line-chart>
+                </div>
+              </div>
+            </ng-container>
+            <ng-template #loadingAreas>
+              <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+            </ng-template>
+          </div>
+        </div>
+        <div class="principal__area-kpi-chart">
+          <span *ngIf="!isLoadingAreas">
+            {{ selectedArea.title }} - {{ selectedKpi | kpiName }}
+          </span>
+          <!-- <ng-template #loadingChart>
+            <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+          </ng-template> -->
+          <app-bar-chart-with-goals *ngIf="!isLoadingAreas; else placeholderChart" [name]="selectedKpi | kpiName"
+            [data]="selectedArea[selectedKpi].data" [max]="selectedKpi | kpiChartMax"></app-bar-chart-with-goals>
+          <ng-template #placeholderChart>
+            <app-bar-chart-with-goals [name]="selectedKpi | kpiName" [data]="placeholderWeeklyChart"
+              [max]="selectedKpi | kpiChartMax"></app-bar-chart-with-goals>
+          </ng-template>
+        </div>
+        <div class="principal__area-kpis">
+          <div class="principal__kpis-container">
+            <div class="principal__kpi-card" [class.selected]="isDisponibilitySelected()"
+              (click)="selectDisponibilityKpi()">
+              <div class="principal__kpi-card-title">
+                Disponibilidad
+              </div>
+              <app-kpi-indicator *ngIf="!isLoadingAreas; else loadingDisCard" symbol="%" deltaPosition="bottom"
+                size="large" [value]="selectedArea.DIS.card.value"
+                [delta]="selectedArea.DIS.card.delta"></app-kpi-indicator>
+              <ng-template #loadingDisCard>
+                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+              </ng-template>
+            </div>
+            <div class="principal__kpi-card" [class.selected]="isUsageSelected()" (click)="selectUsageKpi()">
+              <div class="principal__kpi-card-title">
+                Utilización
+              </div>
+              <app-kpi-indicator *ngIf="!isLoadingAreas; else loadingUsoCard" symbol="%" deltaPosition="bottom"
+                size="large" [value]="selectedArea.UTIL.card.value"
+                [delta]="selectedArea.UTIL.card.delta"></app-kpi-indicator>
+              <ng-template #loadingUsoCard>
+                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+              </ng-template>
+            </div>
+            <div class="principal__kpi-card" [class.selected]="isTMEFSelected()" (click)="selectTMEFKpi()">
+              <div class="principal__kpi-card-title">
+                TMEF
+              </div>
+              <app-kpi-indicator *ngIf="!isLoadingAreas; else loadingTmefCard" symbol="h" deltaPosition="bottom"
+                size="large" [value]="selectedArea.TMEF.card.value"
+                [delta]="selectedArea.TMEF.card.delta"></app-kpi-indicator>
+              <ng-template #loadingTmefCard>
+                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+              </ng-template>
+            </div>
+            <div class="principal__kpi-card" [class.selected]="isTMPRSelected()" (click)="selectTMPRKpi()">
+              <div class="principal__kpi-card-title">
+                TMPR
+              </div>
+              <app-kpi-indicator *ngIf="!isLoadingAreas; else loadingTmpr" symbol="h" deltaPosition="bottom"
+                size="large" [value]="selectedArea.TMPR.card.value"
+                [delta]="selectedArea.TMPR.card.delta"></app-kpi-indicator>
+              <ng-template #loadingTmpr>
+                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+              </ng-template>
+            </div>
+          </div>
+        </div>
+      </div>
+    </ng-container>
+    <div class="principal__padding"></div>
+  </ng-container>
+</div>

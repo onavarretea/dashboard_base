@@ -1,0 +1,153 @@
+@if (sections.length === 0) {
+    <div class="grmdTable__empty">
+        <div class="grmdTable__empty__text">
+            Cargando resultados
+        </div>
+    </div>
+} @else {
+    <div class="grmdTable">
+        <div class="grmdTable__headers">
+            <div class="grmdTable__headers__area grmdTable__headers__area--noBackground">
+                
+            </div>
+            <div class="grmdTable__headers__subArea grmdTable__headers__subArea--noBackground">
+                
+            </div>
+            <div class="grmdTable__headers__weekly">
+                <div class="grmdTable__headers__weekly__title">SEMANA</div>
+                <div class="grmdTable__headers__weekly__date">{{tituloSemanal}}</div>
+                <div class="grmdTable__headers__weekly__headersName">
+                    <div class="grmdTable__headers__weekly__headersName__real">REAL</div>
+                    <div class="grmdTable__headers__weekly__headersName__program">PROGRAMA</div>
+                    <div class="grmdTable__headers__weekly__headersName__semaforo"></div>
+                    <div class="grmdTable__headers__weekly__headersName__variation">VARIACIÓN</div>
+                </div>
+            </div>
+            <div class="grmdTable__headers__monthly">
+                <div class="grmdTable__headers__monthly__title">MES ACUMULADO</div>
+                <div class="grmdTable__headers__monthly__date">{{tituloMensual}}</div>
+                <div class="grmdTable__headers__monthly__headersName">
+                    <div class="grmdTable__headers__monthly__headersName__real">REAL</div>
+                    <div class="grmdTable__headers__monthly__headersName__program">PPTO</div>
+                    <div class="grmdTable__headers__monthly__headersName__semaforo"></div>
+                    <div class="grmdTable__headers__monthly__headersName__variation">VARIACIÓN</div>
+                </div>
+            </div>
+            <div class="grmdTable__headers__yearly">
+                <div class="grmdTable__headers__yearly__title">AÑO ACUMULADO</div>
+                <div class="grmdTable__headers__yearly__date">{{tituloAnual}}</div>
+                <div class="grmdTable__headers__yearly__headersName">
+                    <div class="grmdTable__headers__yearly__headersName__real">REAL</div>
+                    <div class="grmdTable__headers__yearly__headersName__program">PPTO</div>
+                    <div class="grmdTable__headers__yearly__headersName__semaforo"></div>
+                    <div class="grmdTable__headers__yearly__headersName__variation">VARIACIÓN</div>
+                </div>
+            </div>
+        </div>
+        @for (section of sections; track section.title) {
+            <div class="grmdTable__body">
+                <div class="grmdTable__body__area" [style.grid-row-end]="'span ' + section.metrics.length">
+                    {{section.title}}
+                </div>
+                @for (metric of section.metrics; track metric.name) {
+                    <div class="grmdTable__body__subArea">{{metric.name}}</div>
+                    <div class="grmdTable__body__weekly">
+                        <div class="grmdTable__body__weekly__real">
+                            @if (formatValue(metric.values.semanal.real) !== null) {
+                                {{formatValue(metric.values.semanal.real)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__weekly__program">
+                            @if (formatValue(metric.values.semanal.program) !== null) {
+                                {{formatValue(metric.values.semanal.program)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__weekly__semaforo">
+                            @if (metric.values.semanal.variation !== null) {
+                                <app-semaforo [kpiReal]="metric.values.semanal.real" [kpiProgramado]="metric.values.semanal.program"></app-semaforo>
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__weekly__variation">
+                            @if (metric.values.semanal.variation !== null) {
+                                {{metric.values.semanal.variation}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                    </div>
+                    <div class="grmdTable__body__monthly">
+                        <div class="grmdTable__body__monthly__real">
+                            @if (formatValue(metric.values.mensual.real) !== null) {
+                                {{formatValue(metric.values.mensual.real)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__monthly__program">
+                            @if (formatValue(metric.values.mensual.program) !== null) {
+                                {{formatValue(metric.values.mensual.program)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__monthly__semaforo">
+                            @if (metric.values.mensual.variation !== null) {
+                                <app-semaforo [kpiReal]="metric.values.mensual.real" [kpiProgramado]="metric.values.mensual.program"></app-semaforo>
+                            } @else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__monthly__variation">
+                            @if (metric.values.mensual.variation !== null) {
+                                {{metric.values.mensual.variation}}
+                            } @else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                    </div>
+                    <div class="grmdTable__body__yearly">
+                        <div class="grmdTable__body__yearly__real">
+                            @if (formatValue(metric.values.anual.real) !== null) {
+                                {{formatValue(metric.values.anual.real)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__yearly__program">
+                            @if (formatValue(metric.values.anual.program) !== null) {
+                                {{formatValue(metric.values.anual.program)}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__yearly__semaforo">
+                            @if (metric.values.anual.variation !== null) {
+                                <app-semaforo [kpiReal]="metric.values.anual.real" [kpiProgramado]="metric.values.anual.program"></app-semaforo>
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                        <div class="grmdTable__body__yearly__variation">
+                            @if (metric.values.anual.variation !== null) {
+                                {{metric.values.anual.variation}}
+                            }@else {
+                                <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+                            }
+                        </div>
+                    </div>
+                }
+    
+                <div class="separator"></div>
+            </div>
+        }
+    
+    </div>
+    
+
+}    

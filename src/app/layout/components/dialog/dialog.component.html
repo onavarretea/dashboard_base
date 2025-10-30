@@ -1,0 +1,16 @@
+<h1 mat-dialog-title>{{data.title}}</h1>
+<div mat-dialog-content color="primary">
+  <p>{{data.message}}</p>
+</div>
+<div mat-dialog-actions>
+  @for (opt of data.options; track opt) {
+    <button mat-raised-button [color]="opt.color" style="margin: 8px !important" (click)="terminate(opt.value)">
+      @if (opt.icon) {
+        <mat-icon class="white-100-fg" >{{opt.icon}}</mat-icon>
+      }
+      <!-- &nbsp;{{opt.text}} -->
+      <span class="secondary-text" class="white-100-fg">&nbsp;{{opt.text}}</span>
+    </button>
+  }
+  <!-- <button mat-button cdkFocusInitial (click)="onOk()">Ok</button> -->
+</div>

@@ -1,0 +1,129 @@
+nav.sidebar-navigation__navbar {
+  height: 100%;
+  background-color: #1E293B;
+  border-radius: 15px 0 0 15px;
+  padding: 50px 29px 27px 20px;
+  font-family: Inter;
+  color: #FFFFFF;
+  font-weight: 600;
+
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  li > span {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    cursor: pointer;
+    
+    & .mat-icon {
+      font-size: 12px;
+      height: min-content;
+      min-height: min-content;
+      width: min-content;
+      min-width: min-content;
+    }
+  }
+
+  .sidebar-navigation__district > span {
+    color: #E65408;
+    font-size: 18px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-right: 35px;
+    cursor: default;
+  }
+
+  .sidebar-navigation__district > span,
+  .sidebar-navigation__district {
+    font-weight: bold;
+  }
+  
+  .sidebar-navigation__district,
+  .sidebar-navigation__division {
+    & > span {
+      text-transform: uppercase;
+    }
+  }
+
+  .sidebar-navigation__division,
+  .sidebar-navigation__operation,
+  .sidebar-navigation__area4,
+  .sidebar-navigation__area5,
+  .sidebar-navigation__area6,
+  .sidebar-navigation__area7,
+  .sidebar-navigation__area8,
+  .sidebar-navigation__area9,
+  .sidebar-navigation__area10,
+  .sidebar-navigation__area11,
+  .sidebar-navigation__area12 {
+    & > ul {
+      display: none;
+    }
+
+    & > span {
+      font-size: 14px;
+    }
+
+    &.selected {
+      & > span {
+        color: #F4AA00;
+
+        & > .mat-icon {
+          transform: rotate(90deg);
+        }
+      }
+
+      & > ul {
+        display: block;
+      }
+    }
+  }
+  .sidebar-navigation__division > span {
+    padding-left: 5px;
+  }
+
+  .sidebar-navigation__operation > span {
+    padding-left: 15px;
+  }
+
+  .sidebar-navigation__area4 > span {
+    padding-left: 25px;
+  }
+
+  .sidebar-navigation__area5 > span {
+    padding-left: 35px;
+  }
+
+  .sidebar-navigation__area6 > span {
+    padding-left: 45px;
+  }
+
+  .sidebar-navigation__area7 > span {
+    padding-left: 55px;
+  }
+
+  .sidebar-navigation__area8 > span {
+    padding-left: 65px;
+  }
+
+  .sidebar-navigation__area9 > span {
+    padding-left: 75px;
+  }
+
+  .sidebar-navigation__area10 > span {
+    padding-left: 85px;
+  }
+
+  .sidebar-navigation__area11 > span {
+    padding-left: 95px;
+  }
+
+  .sidebar-navigation__area12 > span {
+    padding-left: 105px;
+  }
+}

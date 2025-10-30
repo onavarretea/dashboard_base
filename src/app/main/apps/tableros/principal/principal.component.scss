@@ -1,0 +1,463 @@
+.principal__container {
+  overflow-x: scroll;
+  max-width: 2000px;
+  margin: 0 auto;
+  display: grid;
+  padding: 16px 68px;
+  width: 100%;
+  font-family: 'Roboto', sans-serif;
+  color: #fff;
+  grid-template-columns: 
+    [title] min-content
+    20px
+    [division] 1fr
+    [disponibility] 1.5fr
+    [usage] 1.5fr
+    [tmef] 0.75fr
+    [tmpr] 0.75fr
+    [arrow] min-content;
+  @media screen and (max-width: 1366px) {
+    grid-template-columns: 
+      [title] min-content
+      20px
+      [division] minmax(max-content, 1fr)
+      [disponibility] minmax(325px, 1.5fr)
+      [usage] minmax(325px, 1.5fr)
+      [tmef] minmax(125px, 1fr)
+      [tmpr] minmax(125px, 1fr)
+      [arrow] min-content;
+  }
+  grid-template-rows: repeat(auto-fill, minmax(0, max-content));
+
+  .principal__loading-kpis {
+    grid-column: disponibility / arrow;
+  }
+
+  .principal__banner-container {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: max-content repeat(3, 1fr);
+
+    .principal__global-header {
+
+    }
+
+    .MOL {
+      grid-column-start: 2;
+    }
+
+    .API {
+      grid-column-start: 3;
+    }
+
+    .FUS {
+      grid-column-start: 4;
+    }
+
+    .principal__banner {
+      grid-column: 1 / -1;
+      background-color: #1E293B;
+      padding: 6px 36px;
+      max-height: 70px;
+      justify-content: center;
+      gap: 100px;
+      display: grid;
+      grid-template-columns: subgrid;
+      grid-template-rows: 58px;
+  
+      & > .principal__operation {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+  
+        & > .principal__operation-icon {
+          color: white;
+          position: relative;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 18px;
+          font-weight: bold;
+    
+          & > img {
+            filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg);
+            max-width: 60px;
+          }
+        }
+      }
+    }
+  }
+
+  .operation-header {
+    font-size: 18px;
+  }
+
+  .principal__date_header,
+  .principal__usage-header,
+  .principal__disponibility-header,
+  .principal__tmef-header,
+  .principal__tmpr-header,
+  .principal__title,
+  .principal__division,
+  .operation-header {
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  .principal__date_header,
+  .principal__usage-header,
+  .principal__disponibility-header,
+  .principal__tmef-header,
+  .principal__tmpr-header {
+    align-self: end;
+    font-size: 18px;
+    padding: 12px 0;
+
+    @media screen and (max-width: 1366px) {
+      font-size: 14px;
+    }
+  }
+
+  .principal__title {
+    @media screen and (max-width: 1366px) {
+      font-size: 16px;
+    }
+
+    grid-column-start: title;
+    background-color: #106470;
+    -ms-writing-mode: tb-rl;
+    -webkit-writing-mode: vertical-tb;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+    font-size: 24px;
+    padding: 0 23px;
+  }
+
+  .principal__division,
+  .principal__usage,
+  .principal__disponibility,
+  .principal__tmef,
+  .principal__tmpr,
+  .principal__arrow,
+  .principal__mining-operation-details,
+  .principal__loading-kpis {
+    background-color: #1E293B;
+    border-bottom: 1px solid #444444;
+  }
+
+  .principal__division,
+  .principal__usage,
+  .principal__disponibility,
+  .principal__tmef,
+  .principal__tmpr,
+  .principal__arrow,
+  .principal__loading-kpis {
+    display: flex;
+    align-items: center;
+    padding: 14.5px;
+    max-height: 70px;
+
+    @media screen and (max-width: 1366px) {
+      padding: 14.5px 5px;
+    }
+  }
+
+  .principal__division {
+    grid-column-start: division;
+  }
+
+  .principal__date_header {
+    grid-column-start: title;
+    grid-column-end: disponibility;
+  }
+
+  .principal__date_header,
+  .principal__global-header {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 6px 0;
+    text-align: left;
+
+    @media screen and (max-width: 1366px) {
+      font-size: 10px;
+    }
+  }
+
+  .principal__division {
+    @media screen and (max-width: 1366px) {
+      font-size: 16px;
+    }
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    color: #F4AA00;
+  }
+
+  .principal__division,
+  .principal__arrow {
+    cursor: pointer;
+
+    &.loading {
+      cursor: default;
+    }
+  }
+
+  .principal__usage,
+  .principal__disponibility {
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    grid-template-rows: 70px;
+    gap: 0;
+
+    @media screen and (max-width: 1366px) {
+      padding: 0 5px;
+    }
+  }
+
+  .principal__division {
+    justify-content: center;
+  }
+
+  .principal__arrow {
+    grid-column-start: arrow;
+    width: 50px;
+    justify-content: center;
+
+    @media screen and (max-width: 1366px) {
+      & .mat-icon {
+        min-width: 16px;
+        min-height: 16px;
+        width: 16px;
+        height: 16px;
+        font-size: 16px;
+      }
+    }
+  }
+
+  .principal__selected-block {
+    & .mat-icon {
+      transform: rotate(90deg);
+    }
+  }
+
+  .principal__usage-header,
+  .principal__usage {
+    grid-column-start: usage;
+  }
+
+  .principal__disponibility,
+  .principal__disponibility-header {
+    grid-column-start: disponibility;
+  }
+
+  .principal__tmef,
+  .principal__tmef-header {
+    grid-column-start: tmef;
+  }
+
+  .principal__disponibility,
+  .principal__usage,
+  .principal__tmef,
+  .principal__tmpr {
+    display: flex;
+    justify-content: center;
+  }
+
+  .principal__tmpr,
+  .principal__tmpr-header {
+    grid-column-start: tmpr;
+  }
+
+  @for $i from 1 through 10 {
+    .principal__span-#{$i} {
+      grid-row-end: span #{$i};
+    }
+  }
+
+  .principal__mining-operation-details,
+  .principal__padding {
+    grid-column: division / -1;
+  }
+
+  .principal__padding {
+    height: 10px;
+  }
+
+  .principal__mining-operation-details {
+    height: 500px;
+    padding: 20px 43px;
+    display: grid;
+    grid-template-columns: 
+      [areas] minmax(360px, max-content)
+      [chart] 1fr
+      [kpis] 1fr;
+    gap: 14px;
+
+    @media screen and (max-width: 1366px) {
+      padding: 20px 25px;
+      gap: 10px;
+    }
+
+    & > .principal__areas-container > .principal__area-card,
+    & > .principal__area-kpis > .principal__kpis-container > .principal__kpi-card {
+      &.selected {
+        background: rgba(19, 24, 34, 0.75);
+      }
+    }
+
+
+    .principal__areas-container {
+      grid-column-start: areas;
+      overflow-y: scroll;
+      padding: 0 10px;
+
+      .principal__area-card {
+        @media screen and (max-width: 1366px) {
+          padding: 18px;
+          gap: 8px;
+        }
+
+        cursor: pointer;
+
+        &.loading {
+          cursor: default;
+        }
+        min-height: 185px;
+        background-color: #293445;
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 15px;
+        font-family: 'Roboto', sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .principal__area-header {
+          padding-bottom: 4px;
+          display: flex;
+          justify-content: space-between;
+        
+          .principal__area-name {
+            @media screen and (max-width: 1366px) {
+              font-size: 14px;
+            }
+
+            font-weight: bold;
+            font-size: 18px;
+          }
+  
+          .principal__area-button {
+            font-family: 'Roboto', sans-serif;
+            cursor: pointer;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+
+            @media screen and (max-width: 1366px) {
+              font-size: 12px;
+            }
+  
+            .mat-icon {
+              width: 15px;
+              height: 15px;
+              min-height: 15px;
+              min-width: 15px;
+              font-size: 15px;
+
+              @media screen and (max-width: 1366px) {
+                width: 12px;
+                height: 12px;
+                min-height: 12px;
+                min-width: 12px;
+                font-size: 12px;
+              }
+            }
+          }
+        }
+
+        .principal__area-chart-comparison {
+          max-height: 70px;
+          padding-left: 6px;
+          display: grid;
+          grid-template-columns: 1fr 200px;
+          position: relative;
+          justify-content: space-between;
+          border-bottom: 1px solid #47546b;
+          text-transform: uppercase;
+          font-size: 14px;
+          font-weight: 500;
+          align-items: center;
+          padding-bottom: 80px;
+          margin-top: -35px;
+
+          @media screen and (max-width: 1366px) {
+            font-size: 10px;
+            column-gap: 12px;
+            row-gap: 3px;
+            padding-top: 4px;
+          }
+        }
+      }
+    }
+
+    .principal__area-kpi-chart {
+      font-size: 24px;
+
+      @media screen and (max-width: 1366px) {
+        font-size: 16px;
+      }
+    }
+
+    .principal__area-kpi-chart {
+      grid-column-start: chart;
+      font-weight: bold;
+    }
+
+    .principal__area-kpis {
+      grid-column-start: kpis;
+
+      .principal__kpis-container {
+        display: grid;
+        height: 100%;
+        width: 100%;
+        padding-bottom: 55px;
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+        @media screen and (max-width: 1366px) {
+          padding-bottom: 120px;
+          gap: 12px;
+        }
+
+        .principal__kpi-card {
+          background-color: #293444;
+          border-radius: 15px;
+          padding: 15px;
+          font-size: 20px;
+          position: relative;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          cursor: pointer;
+
+          @media screen and (max-width: 1366px) {
+            font-size: 12px;
+          }
+          
+          .principal__kpi-card-title {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+          }
+        }
+      }
+    }
+  }
+}

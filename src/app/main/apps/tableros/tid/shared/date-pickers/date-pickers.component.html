@@ -1,0 +1,58 @@
+<ng-container style="display: flex; flex-direction: column;">
+  <!-- <p class="date-picker__label">Selecciona una fecha</p> -->
+  <mat-form-field class="date-picker__form-field">
+    <div class="date-picker__container">
+      <div class="date-picker__input-container">
+        <input
+          style="text-align: end"
+          [max]="maxDate"
+          matInput
+          [matDatepicker]="startPicker"
+          [formControl]="range.controls.start"
+          class="date-picker__input"
+          style="color: white"
+        />
+        <mat-datepicker #startPicker startView="year"></mat-datepicker>
+      </div>
+      <p style="margin-left: 2rem; margin-right: 2rem">-</p>
+      <div class="date-picker__input-container">
+        <input
+          matInput
+          [matDatepicker]="endPicker"
+          placeholder="Fecha de término"
+          [formControl]="range.controls.end"
+          class="date-picker__input"
+          style="color: white"
+        />
+        <!-- <mat-datepicker-toggle matSuffix [for]="endPicker"></mat-datepicker-toggle> -->
+        <mat-datepicker #endPicker></mat-datepicker>
+      </div>
+      <!-- <mat-datepicker-toggle matSuffix [for]="startPicker"></mat-datepicker-toggle> -->
+      <svg
+        (click)="startPicker.open()"
+        style="color: white; margin: 0 2rem"
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-20 w-20 cursor-pointer"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+        />
+      </svg>
+    </div>
+    @if (range.controls.start.hasError('matDatepickerParse') ||
+    range.controls.start.hasError('required')) {
+    <mat-error class="date-picker__error"> Fecha de inicio inválida </mat-error>
+    } @if (range.controls.end.hasError('matDatepickerParse') ||
+    range.controls.end.hasError('required')) {
+    <mat-error class="date-picker__error">
+      Fecha de término inválida
+    </mat-error>
+    }
+  </mat-form-field>
+</ng-container>

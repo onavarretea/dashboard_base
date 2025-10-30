@@ -1,0 +1,17 @@
+<div class="report-container">
+  <div class="title-container">
+    <div>
+      <h1>Reporte Gerencia de Recursos Mineros y Desarrollo</h1>
+    </div>
+    <app-grmd-date-pickers class="grmd-date-datepicker" (dateRange)="setDate($event)"></app-grmd-date-pickers>
+  </div>
+  @if (group$ | async; as group) {
+    <div class="exportToExcel" style="display: flex; justify-content: end; width: 100%;">
+      <!-- <button (click)="printPDF()" style="padding: 1rem 1.5rem; border-radius: 25px; margin: 0 15px; background-color: #334155; color: white; border: 0; cursor: pointer;">Exportar a PDF</button> -->
+      <button (click)="exportToExcel()" style="padding: 1rem 1.5rem; border-radius: 25px; margin: 0 30px 0 15px; background-color: #334155; color: white; border: 0; cursor: pointer;">Descargar Excel</button>
+    </div>
+    @for (endpoint of group; track endpoint) {
+      <app-grmd-table [dateArray]="dateArray" [endpoint]="endpoint" (exportData)="onExportData($event)"></app-grmd-table>
+    }
+  }
+</div>

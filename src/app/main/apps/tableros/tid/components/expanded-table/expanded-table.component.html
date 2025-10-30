@@ -1,0 +1,190 @@
+@if (!isChange) {
+<mat-progress-bar mode="indeterminate"></mat-progress-bar>
+<!-- <div class="grmdTable__empty">
+    <div class="grmdTable__empty__text">
+        Cargando resultados
+    </div>
+  </div> -->
+}
+<div class="expanded-table" [ngClass]="{
+    'expanded-table--level1': node.level === '1',
+    'expanded-table--level2': node.level === '2',
+    'expanded-table--level3': node.level >= '3',
+    'expanded-table--level4': node.level >= '4',
+    'expanded-table--level5': node.level >= '5',
+    'expanded-table--level6': node.level >= '6',
+   'expanded-table-pointer': node.children?.length > '0'
+  }" (click)="toggleChildren(node)">
+  <!-- <div class="expanded-table__code">{{ node.code || '' }}</div> -->
+
+  <div class="expanded-table__arrow">
+    <mat-icon class="expanded-table__icon" [ngClass]="{'expanded-table__icon_2':node.expanded}"
+      *ngIf="node.children?.length > 0">
+      {{ node.expanded ? 'keyboard_arrow_down' : 'keyboard_arrow_right' }}
+    </mat-icon>
+  </div>
+
+  <div class="expanded-table__name">{{ node.name }}</div>
+
+  <div class="expanded-table__data" *ngIf="getNodeData(node.code)">
+    <p class="expanded-table__value expanded-table__value--main">
+      {{ getNodeData(node.code)?.CDM != null ? (getNodeData(node.code)?.CDM | roundToOneDecimals) + '%' : '-' }}
+      <ng-container *ngIf="getSharedGranularity() === 'SEM'; else mesGranularity">
+        <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.CDM"
+          [kpiProgramado]="getNodeData(node.code)?.CDM_PAM">
+        </app-semaforo>
+        <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+          {{ getNodeData(node.code)?.CDM_PAM != null ? 'PAM:' + (getNodeData(node.code)?.CDM_PAM | roundToOneDecimals) + '%' : '-' }}
+        </p>
+      </ng-container>
+      <ng-template #mesGranularity>
+        <div>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.CDM"
+              [kpiProgramado]="getNodeData(node.code)?.CDM_P0">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.CDM_P0 != null ? 'P0:' + (getNodeData(node.code)?.CDM_P0 | roundToOneDecimals) + '%' : '-' }}
+          </p>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--bottom">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.CDM"
+              [kpiProgramado]="getNodeData(node.code)?.CDM_PAM">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.CDM_PAM != null ? 'PAM:' + (getNodeData(node.code)?.CDM_PAM | roundToOneDecimals) + '%' : '-' }}
+          </p>
+        </div>
+      </ng-template>
+    </p>
+  </div>
+
+  <div class="expanded-table__data" *ngIf="getNodeData(node.code)">
+    <p class="expanded-table__value expanded-table__value--main">
+      {{ getNodeData(node.code)?.DIS != null ? (getNodeData(node.code)?.DIS | roundToOneDecimals) + '%' : '-' }}
+      <ng-container *ngIf="getSharedGranularity() === 'SEM'; else mesGranularity">
+        <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+          <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.DIS"
+            [kpiProgramado]="getNodeData(node.code)?.DIS_PAM">
+          </app-semaforo>
+          {{ getNodeData(node.code)?.DIS_PAM != null ? 'PAM:' + (getNodeData(node.code)?.DIS_PAM | roundToOneDecimals) + '%' : '-' }}
+        </p>
+      </ng-container>
+      <ng-template #mesGranularity>
+        <div>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.DIS"
+              [kpiProgramado]="getNodeData(node.code)?.DIS_P0">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.DIS_P0 != null ? 'P0:' + (getNodeData(node.code)?.DIS_P0 | roundToOneDecimals) + '%' : '-' }}
+          </p>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--bottom">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.DIS"
+              [kpiProgramado]="getNodeData(node.code)?.DIS_PAM">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.DIS_PAM != null ? 'PAM:' + (getNodeData(node.code)?.DIS_PAM | roundToOneDecimals) + '%' : '-' }}
+          </p>
+        </div>
+      </ng-template>
+    </p>
+  </div>
+
+  <div class="expanded-table__data" *ngIf="getNodeData(node.code)">
+    <p class="expanded-table__value expanded-table__value--main">
+      {{ getNodeData(node.code)?.UTIL != null ? (getNodeData(node.code)?.UTIL | roundToOneDecimals) + '%' : '-' }}
+      <ng-container *ngIf="getSharedGranularity() === 'SEM'; else mesGranularity">
+        <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+          <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.UTIL"
+            [kpiProgramado]="getNodeData(node.code)?.UTIL_PAM">
+          </app-semaforo>
+          {{ getNodeData(node.code)?.UTIL_PAM != null ? 'PAM:' + (getNodeData(node.code)?.UTIL_PAM | roundToOneDecimals) + '%' : '-' }}
+        </p>
+      </ng-container>
+      <ng-template #mesGranularity>
+        <div>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.UTIL"
+              [kpiProgramado]="getNodeData(node.code)?.UTIL_P0">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.UTIL_P0 != null ? 'P0:' + (getNodeData(node.code)?.UTIL_P0 | roundToOneDecimals) + '%' : '-' }}
+          </p>
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--bottom">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;" [kpiReal]="getNodeData(node.code)?.UTIL"
+              [kpiProgramado]="getNodeData(node.code)?.UTIL_PAM">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.UTIL_PAM != null ? 'PAM:' + (getNodeData(node.code)?.UTIL_PAM | roundToOneDecimals) + '%' : '-' }}
+          </p>
+        </div>
+      </ng-template>
+    </p>
+  </div>
+
+  <div class="expanded-table__data" *ngIf="getNodeData(node.code)">
+    <p class="expanded-table__value expanded-table__value--main">
+      {{ getNodeData(node.code)?.TMEF != null ? (getNodeData(node.code)?.TMEF | hoursToTime): '' }}
+      <!-- <ng-container *ngIf="getSharedGranularity() === 'SEM'; else mesGranularity">
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+              [kpiReal]="getNodeData(node.code)?.TMEF"
+              [kpiProgramado]="getNodeData(node.code)?.TMEF_PAM">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.TMEF_PAM != null ? 'PAM:' + (getNodeData(node.code)?.TMEF_PAM | hoursToTime) : '' }}
+          </p>
+        </ng-container> -->
+      <!-- <ng-template #mesGranularity>
+          <div>
+            <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+              <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+                [kpiReal]="getNodeData(node.code)?.TMEF"
+                [kpiProgramado]="getNodeData(node.code)?.TMEF_P0">
+              </app-semaforo>
+              {{ getNodeData(node.code)?.TMEF_P0 != null ? 'P0:' + (getNodeData(node.code)?.TMEF_P0 | hoursToTime) : '' }}
+            </p>
+            <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--bottom">
+              <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+                [kpiReal]="getNodeData(node.code)?.TMEF"
+                [kpiProgramado]="getNodeData(node.code)?.TMEF_PAM">
+              </app-semaforo>
+              {{ getNodeData(node.code)?.TMEF_PAM != null ? 'PAM:' + (getNodeData(node.code)?.TMEF_PAM | hoursToTime) : '' }}
+            </p>
+          </div>
+        </ng-template> -->
+    </p>
+  </div>
+
+  <div class="expanded-table__data" *ngIf="getNodeData(node.code)">
+    <p class="expanded-table__value expanded-table__value--main">
+      {{ getNodeData(node.code)?.TMPR != null ? (getNodeData(node.code)?.TMPR | hoursToTime) : '' }}
+      <!-- <ng-container *ngIf="getSharedGranularity() === 'SEM'; else mesGranularity">
+          <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+            <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+              [kpiReal]="getNodeData(node.code)?.TMPR"
+              [kpiProgramado]="getNodeData(node.code)?.TMPR_PAM">
+            </app-semaforo>
+            {{ getNodeData(node.code)?.TMPR_PAM != null ? 'PAM:' + (getNodeData(node.code)?.TMPR_PAM | hoursToTime) : '' }}
+          </p>
+        </ng-container> -->
+      <!-- <ng-template #mesGranularity>
+          <div>
+            <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--top">
+              <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+                [kpiReal]="getNodeData(node.code)?.TMPR"
+                [kpiProgramado]="getNodeData(node.code)?.TMPR_P0">
+              </app-semaforo>
+              {{ getNodeData(node.code)?.TMPR_P0 != null ? 'P0:' + (getNodeData(node.code)?.TMPR_P0 | hoursToTime) : '' }}
+            </p>
+            <p class="expanded-table__value expanded-table__value--secondary expanded-table__value--bottom">
+              <app-semaforo style=" padding-left: 1rem; padding-right: 0.75rem;"
+                [kpiReal]="getNodeData(node.code)?.TMPR"
+                [kpiProgramado]="getNodeData(node.code)?.TMPR_PAM">
+              </app-semaforo>
+              {{ getNodeData(node.code)?.TMPR_PAM != null ? 'PAM:' + (getNodeData(node.code)?.TMPR_PAM | hoursToTime) : '' }}
+            </p>
+          </div>
+        </ng-template> -->
+    </p>
+  </div>
+</div>
+
+<div class="expanded-table__children" *ngIf="node.expanded">
+  <app-expanded-table *ngFor="let child of node.children; trackBy: trackByFn" [node]="child" [code]="child.code"
+    [granularity]="sharedGranularity" [dateDay]="sharedDateDay" [date]="sharedDate">
+  </app-expanded-table>
+</div>

@@ -1,0 +1,1622 @@
+[
+  {
+    "array": "AR_100001, AR_100018, AR_100090",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:09:27.038Z",
+    "id": "awrq6uqlkfgjx5l",
+    "key": "2",
+    "name": "Chuquicamata - Hidrometalurgia",
+    "updated": "2024-08-22 02:10:00.949Z"
+  },
+  {
+    "array": "AR_100002, AR_100012, AR_100016, AR_100017",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:10:36.113Z",
+    "id": "htu3o4wm8q9xdcx",
+    "key": "AR_100001",
+    "name": "Chuquicamata - Hidrometalurgia - Area Seca",
+    "updated": "2024-08-22 02:10:36.113Z"
+  },
+  {
+    "array": "EQ_100002, EQ_100003, EQ_100010, EQ_100011, EQ_100015, EQ_100016, EQ_100017, EQ_100018, EQ_100019, EQ_100304",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:11:04.726Z",
+    "id": "6nh5s9wlgscmlxd",
+    "key": "AR_100002",
+    "name": "Chuquicamata - Hidrometalurgia - Area Seca",
+    "updated": "2024-08-22 02:11:46.947Z"
+  },
+  {
+    "array": "EQ_100022, EQ_100024, EQ_100027, EQ_100029, EQ_100032, EQ_100034",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:13:02.776Z",
+    "id": "2r49nsdky1fp3mr",
+    "key": "AR_100012",
+    "name": "Chuquicamata - Hidrometalurgia - Area Seca",
+    "updated": "2024-08-22 02:13:02.776Z"
+  },
+  {
+    "array": "EQ_100035, EQ_100036, EQ_100038, EQ_100040",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:13:32.978Z",
+    "id": "pkkscpw4sadpmhx",
+    "key": "AR_100016",
+    "name": "Chuquicamata - Hidrometalurgia - Area Seca",
+    "updated": "2024-08-22 02:13:32.978Z"
+  },
+  {
+    "array": "AR_100020, AR_100040, AR_100068",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:14:04.560Z",
+    "id": "9tdkfi36wnbms9m",
+    "key": "AR_100018",
+    "name": "Chuquicamata - Hidrometalurgia - Area Humeda",
+    "updated": "2024-08-22 02:14:04.560Z"
+  },
+  {
+    "array": "EQ_100125, EQ_100126, EQ_100127, EQ_100128, EQ_100129, EQ_100130, EQ_100153, EQ_100154, EQ_100155, EQ_100156, EQ_100157, EQ_100158, EQ_100159, EQ_100160, EQ_100169, EQ_100170, EQ_100171, EQ_100172, EQ_100173, EQ_100174, EQ_100175, EQ_100247",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:14:36.410Z",
+    "id": "brkez29qhx87gr2",
+    "key": "AR_100068",
+    "name": "Chuquicamata - Hidrometalurgia - Area Humeda",
+    "updated": "2024-08-22 02:14:36.410Z"
+  },
+  {
+    "array": "AR_100091, AR_100106, AR_100115, AR_100123",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:15:11.676Z",
+    "id": "onoouc9lms6zh4k",
+    "key": "AR_100090",
+    "name": "Chuquicamata - Hidrometalurgia - SBL",
+    "updated": "2024-08-22 02:15:11.676Z"
+  },
+  {
+    "array": "EQ_100234",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:15:22.913Z",
+    "id": "7ajm70bq833g2bp",
+    "key": "AR_100115",
+    "name": "Chuquicamata - Hidrometalurgia - SBL",
+    "updated": "2024-08-22 02:15:22.913Z"
+  },
+  {
+    "array": "EQ_100188,EQ_100237,EQ_100243",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:15:41.776Z",
+    "id": "cn2yar0uwi0e307",
+    "key": "AR_100123",
+    "name": "Chuquicamata - Hidrometalurgia - SBL",
+    "updated": "2024-08-22 02:15:41.776Z"
+  },
+  {
+    "array": "AR_200002, AR_200112, AR_200210, AR_200314, AR_200348",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:16:14.748Z",
+    "id": "txn0458hm1ruo0s",
+    "key": "3",
+    "name": "Chuquicamata - Sulfuro",
+    "updated": "2024-08-22 02:16:14.748Z"
+  },
+  {
+    "array": "AR_200315, AR_200343",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:16:37.695Z",
+    "id": "qm2nb8hmtlymoe1",
+    "key": "AR_200314",
+    "name": "Chuquicamata - Sulfuro - Chancado Primario",
+    "updated": "2024-08-22 02:16:37.695Z"
+  },
+  {
+    "array": "EQ_200705, EQ_200706, EQ_200707, EQ_200708, EQ_200711, EQ_200709, EQ_200710, EQ_200714, EQ_200712, EQ_200713, EQ_200715, EQ_200716, EQ_200719, EQ_200720, EQ_200721, EQ_200717, EQ_200718, EQ_200724, EQ_200722, EQ_200723, EQ_200725, EQ_200726, EQ_200727, EQ_200728, EQ_200729, EQ_200730, EQ_200731, EQ_200732, EQ_200746, EQ_200748, EQ_200747, EQ_200738, EQ_200745, EQ_200739, EQ_200740, EQ_200741, EQ_200742, EQ_200743, EQ_200744",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:17:08.799Z",
+    "id": "5h6pa12yp026wib",
+    "key": "AR_200315",
+    "name": "Chuquicamata - Sulfuro - Chancado Primario",
+    "updated": "2024-08-22 02:17:08.799Z"
+  },
+  {
+    "array": "EQ_200749,EQ_200750,EQ_200751,EQ_200752",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:17:32.505Z",
+    "id": "c1bcoom6t7lfbza",
+    "key": "AR_200343",
+    "name": "Chuquicamata - Sulfuro - Chancado Primario",
+    "updated": "2024-08-22 02:17:32.505Z"
+  },
+  {
+    "array": "AR_200349, AR_200394, AR_200396",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:18:10.013Z",
+    "id": "sp1r63272b1vn7j",
+    "key": "AR_200348",
+    "name": "Chuquicamata - Sulfuro - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:18:10.013Z"
+  },
+  {
+    "array": "EQ_200759, EQ_200757, EQ_200760, EQ_200769, EQ_200770, EQ_200758, EQ_200753, EQ_200754, EQ_200755, EQ_200756, EQ_200764, EQ_200763, EQ_200761, EQ_200762, EQ_200768, EQ_200767, EQ_200765, EQ_200766, EQ_200778, EQ_200775, EQ_200777, EQ_200776, EQ_200771, EQ_200772, EQ_200773, EQ_200774, EQ_200781, EQ_200779, EQ_200780, EQ_200784, EQ_200793, EQ_200789, EQ_200792, EQ_200785, EQ_200786, EQ_200787, EQ_200788, EQ_200790, EQ_200791, EQ_200796, EQ_200794, EQ_200795, EQ_200799, EQ_200797, EQ_200798, EQ_200828, EQ_200829, EQ_200830, EQ_200839, EQ_200832, EQ_200831, EQ_200807, EQ_200804, EQ_200806, EQ_200805, EQ_200800, EQ_200801, EQ_200802, EQ_200803, EQ_200810, EQ_200808, EQ_200809, EQ_200813, EQ_200811, EQ_200812, EQ_200821, EQ_200818, EQ_200820, EQ_200819, EQ_200814, EQ_200815, EQ_200816, EQ_200817, EQ_200824, EQ_200822, EQ_200823, EQ_200827, EQ_200825, EQ_200826, EQ_200833, EQ_200838, EQ_200834, EQ_200835",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:18:51.358Z",
+    "id": "orb5m93v4c2v1rw",
+    "key": "AR_200349",
+    "name": "Chuquicamata - Sulfuro - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:18:51.358Z"
+  },
+  {
+    "array": "EQ_200836,EQ_200837",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:19:11.182Z",
+    "id": "av8et6m8d7pq14w",
+    "key": "AR_200394",
+    "name": "Chuquicamata - Sulfuro - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:19:11.182Z"
+  },
+  {
+    "array": "EQ_200840",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:19:24.784Z",
+    "id": "d8womlwxkv6gj0c",
+    "key": "EQ_200837",
+    "name": "Chuquicamata - Sulfuro - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:19:24.784Z"
+  },
+  {
+    "array": "AR_200003, AR_200055, AR_200067, AR_200102",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:19:51.553Z",
+    "id": "bane21rmm33r2hu",
+    "key": "AR_200002",
+    "name": "Chuquicamata - Sulfuro - Molienda",
+    "updated": "2024-08-22 02:19:51.553Z"
+  },
+  {
+    "array": "EQ_200118, EQ_200119, EQ_200120, EQ_200121, EQ_200122, EQ_200123, EQ_200124, EQ_200129, EQ_200130, EQ_200131, EQ_200132, EQ_200133, EQ_200134, EQ_200135, EQ_200140, EQ_200141, EQ_200142, EQ_200143, EQ_200144, EQ_200145, EQ_200146, EQ_200147, EQ_200148, EQ_200149",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:21:43.189Z",
+    "id": "fg4t8uf0bpwhqj5",
+    "key": "AR_200055",
+    "name": "Chuquicamata - Sulfuro - Molienda",
+    "updated": "2024-08-22 02:22:10.430Z"
+  },
+  {
+    "array": "EQ_200001, EQ_200002, EQ_200003, EQ_200004, EQ_200009, EQ_200010, EQ_200011, EQ_200012, EQ_200013, EQ_200014, EQ_200019, EQ_200020, EQ_200021, EQ_200024, EQ_200025, EQ_200028, EQ_200029, EQ_200030, EQ_200033, EQ_200034, EQ_200037, EQ_200038, EQ_200039, EQ_200040, EQ_200041, EQ_200046, EQ_200047, EQ_200048, EQ_200049, EQ_200050, EQ_200055, EQ_200056, EQ_200057, EQ_200058, EQ_200059, EQ_200064, EQ_200065, EQ_200066, EQ_200067, EQ_200068, EQ_200073, EQ_200074, EQ_200075, EQ_200076, EQ_200077, EQ_200082, EQ_200083, EQ_200084, EQ_200085, EQ_200086, EQ_200091, EQ_200092, EQ_200093, EQ_200094, EQ_200095, EQ_200100, EQ_200101, EQ_200102, EQ_200103, EQ_200104, EQ_200109, EQ_200110, EQ_200111, EQ_200112, EQ_200113",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:22:42.826Z",
+    "id": "1pnow3v2exmb5fa",
+    "key": "AR_200003",
+    "name": "Chuquicamata - Sulfuro - Molienda",
+    "updated": "2024-08-22 02:22:42.826Z"
+  },
+  {
+    "array": "EQ_200158, EQ_200159, EQ_200163, EQ_200164, EQ_200165, EQ_200172, EQ_200173, EQ_200178, EQ_200179, EQ_200180, EQ_200181, EQ_200182, EQ_200183, EQ_200184, EQ_200194, EQ_200195, EQ_200196, EQ_200197, EQ_200198, EQ_200199, EQ_200200, EQ_200201, EQ_200202, EQ_200203, EQ_200204, EQ_200205, EQ_200206, EQ_200210, EQ_200216, EQ_200217, EQ_200218, EQ_200219, EQ_200220, EQ_200221, EQ_200222, EQ_200223, EQ_200224, EQ_200225, EQ_200226, EQ_200227",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:23:11.141Z",
+    "id": "3mz4ioru5550vbj",
+    "key": "AR_200067",
+    "name": "Chuquicamata - Sulfuro - Molienda",
+    "updated": "2024-08-22 02:23:11.141Z"
+  },
+  {
+    "array": "EQ_200232, EQ_200233, EQ_200234, EQ_200235, EQ_200236, EQ_200237",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:23:33.026Z",
+    "id": "zs0d266w0nx71bo",
+    "key": "AR_200102",
+    "name": "Chuquicamata - Sulfuro - Molienda",
+    "updated": "2024-08-22 02:23:33.026Z"
+  },
+  {
+    "array": "AR_200113, AR_200133, AR_200147, AR_200171, AR_200180",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:24:08.835Z",
+    "id": "ukak7dtcdkp20hc",
+    "key": "AR_200112",
+    "name": "Chuquicamata - Sulfuro - Flotacion",
+    "updated": "2024-11-13 19:30:38.235Z"
+  },
+  {
+    "array": "EQ_200397,EQ_200399",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:24:23.026Z",
+    "id": "pijtinmoqb15zxl",
+    "key": "AR_200147",
+    "name": "Chuquicamata - Sulfuro - Flotacion",
+    "updated": "2024-08-22 02:24:23.026Z"
+  },
+  {
+    "array": "EQ_200401,EQ_200406,EQ_200411,EQ_200416",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:24:45.299Z",
+    "id": "p2961cyfpwfy15g",
+    "key": "AR_200171",
+    "name": "Chuquicamata - Sulfuro - Flotacion",
+    "updated": "2024-08-22 02:24:45.299Z"
+  },
+  {
+    "array": "AR_200218",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:25:06.759Z",
+    "id": "vymf7j6rm82dmz8",
+    "key": "AR_200210",
+    "name": "Chuquicamata - Sulfuro - Pta. Filtro",
+    "updated": "2024-08-22 02:25:06.759Z"
+  },
+  {
+    "array": "EQ_200555, EQ_200556, EQ_200557, EQ_200568, EQ_200569",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:25:24.845Z",
+    "id": "punx2udnsa0p7ag",
+    "key": "AR_200218",
+    "name": "Chuquicamata - Sulfuro - Pta. Filtro",
+    "updated": "2024-08-22 02:25:24.845Z"
+  },
+  {
+    "array": "AR_300002, AR_300018, AR_300036,AR_300095",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:25:52.147Z",
+    "id": "wb2he1e0sihwpdy",
+    "key": "4",
+    "name": "Ministro Hales",
+    "updated": "2024-10-08 22:09:23.710Z"
+  },
+  {
+    "array": "AR_300003",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:26:49.170Z",
+    "id": "0rnft9hh63hl67g",
+    "key": "AR_300002",
+    "name": "Ministro Hales - Molienda",
+    "updated": "2024-08-22 02:26:49.170Z"
+  },
+  {
+    "array": "EQ_300007, EQ_300011, EQ_300012, EQ_300013, EQ_300014, EQ_300015, EQ_300017, EQ_300019, EQ_300020, EQ_300021, EQ_300159",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:27:15.404Z",
+    "id": "3zqoz04tqtmhbip",
+    "key": "AR_300003",
+    "name": "Ministro Hales - Molienda",
+    "updated": "2024-08-22 02:27:15.404Z"
+  },
+  {
+    "array": "AR_300019, AR_300020, AR_300023, AR_300028, AR_300030, AR_300030",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:27:46.803Z",
+    "id": "jhro35ahpkpo232",
+    "key": "AR_300018",
+    "name": "Ministro Hales - Flotacion",
+    "updated": "2024-08-22 02:27:53.216Z"
+  },
+  {
+    "array": "EQ_300051,EQ_300054",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:28:11.291Z",
+    "id": "eojrbw542cf8h0t",
+    "key": "AR_300023",
+    "name": "Ministro Hales - Flotacion",
+    "updated": "2024-08-22 02:28:11.291Z"
+  },
+  {
+    "array": "AR_300043",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:28:28.745Z",
+    "id": "se04bt2o39cygbm",
+    "key": "AR_300036",
+    "name": "Ministro Hales - Espesamiento Filtrado Concentrado",
+    "updated": "2024-08-22 02:28:28.745Z"
+  },
+  {
+    "array": "EQ_300100, EQ_300101, EQ_300102, EQ_300103, EQ_300104, EQ_300105",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:28:46.598Z",
+    "id": "wm34rzas2phli5b",
+    "key": "AR_300043",
+    "name": "Ministro Hales - Espesamiento Filtrado Concentrado",
+    "updated": "2024-08-22 02:28:46.598Z"
+  },
+  {
+    "array": "AR_400001, AR_400023, AR_400090",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:29:09.509Z",
+    "id": "9e14acyzjn5uj3b",
+    "key": "5",
+    "name": "Radomiro Tomic",
+    "updated": "2024-08-22 02:29:09.509Z"
+  },
+  {
+    "array": "AR_400002, AR_400004, AR_400021, AR_400092, AR_400022",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:29:41.641Z",
+    "id": "6w3iro6ic6jarrs",
+    "key": "AR_400001",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:29:41.641Z"
+  },
+  {
+    "array": "AR_400024, AR_400032, AR_400064",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:30:07.574Z",
+    "id": "1objqaj9ehm0wge",
+    "key": "AR_400023",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:30:07.574Z"
+  },
+  {
+    "array": "EQ_400002,EQ_400003,EQ_400004",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:30:25.494Z",
+    "id": "xfknupwsgew69ag",
+    "key": "AR_400002",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:30:48.504Z"
+  },
+  {
+    "array": "EQ_400006, EQ_400007, EQ_400008, EQ_400009, EQ_400010, EQ_400011, EQ_400013, EQ_400014, EQ_400015, EQ_400016, EQ_400017, EQ_400018, EQ_400026, EQ_400027, EQ_400028, EQ_400029, EQ_400030, EQ_400031, EQ_400032, EQ_400034, EQ_400035, EQ_400036, EQ_400037, EQ_400038, EQ_400039, EQ_400040, EQ_400041, EQ_400042, EQ_400043, EQ_400044, EQ_400045, EQ_400051, EQ_400052, EQ_400053, EQ_400054, EQ_400055, EQ_400056, EQ_400057, EQ_400217, EQ_400218",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:31:14.231Z",
+    "id": "c1v2t7st296eonf",
+    "key": "AR_400004",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:31:14.231Z"
+  },
+  {
+    "array": "EQ_400033, EQ_400058, EQ_400059, EQ_400060, EQ_400061, EQ_400062, EQ_400064, EQ_400065, EQ_400067",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:31:36.931Z",
+    "id": "zy5hw3i61j00v4t",
+    "key": "AR_400092",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:31:36.931Z"
+  },
+  {
+    "array": "EQ_400033, EQ_400058, EQ_400059, EQ_400060, EQ_400061, EQ_400062, EQ_400064, EQ_400065, EQ_400067",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:32:12.188Z",
+    "id": "xh5djly1fheiwcr",
+    "key": "AR_400021",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:32:12.188Z"
+  },
+  {
+    "array": "EQ_400068, EQ_400071, EQ_400073, EQ_400074, EQ_400075, EQ_400077, EQ_400078",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:32:30.163Z",
+    "id": "egk65ta2jlvercp",
+    "key": "AR_400022",
+    "name": "Radomiro Tomic - Area Seca",
+    "updated": "2024-08-22 02:32:30.163Z"
+  },
+  {
+    "array": "EQ_400192, EQ_400195, EQ_400198, EQ_400201, EQ_400204, EQ_400207, EQ_400210, EQ_400211, EQ_400212, EQ_400213, EQ_400214, EQ_400215, EQ_400216",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:32:59.398Z",
+    "id": "vv0le6hpe1ib5qe",
+    "key": "AR_400064",
+    "name": "Radomiro Tomic - Area Humeda",
+    "updated": "2024-08-22 02:32:59.398Z"
+  },
+  {
+    "array": "EQ_400220, EQ_400221, EQ_400223, EQ_400224",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:33:19.612Z",
+    "id": "0xkp6qayu375hxo",
+    "key": "AR_400090",
+    "name": "Radomiro Tomic - Chancado",
+    "updated": "2024-08-22 02:33:19.612Z"
+  },
+  {
+    "array": "AR_500001, AR_500031",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:33:45.814Z",
+    "id": "flur9uhygtk9w7x",
+    "key": "6",
+    "name": "Gabriela Mistral",
+    "updated": "2024-08-22 02:33:45.814Z"
+  },
+  {
+    "array": "AR_500002, AR_500004, AR_500024, AR_500029, AR_500107, AR_500030",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:34:21.262Z",
+    "id": "777q64nc424spgt",
+    "key": "AR_500001",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:34:21.262Z"
+  },
+  {
+    "array": "EQ_500001,EQ_500002",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:34:38.478Z",
+    "id": "rwr76q0ee7txaqx",
+    "key": "AR_500002",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:34:38.478Z"
+  },
+  {
+    "array": "EQ_500005, EQ_500006, EQ_500007, EQ_500011, EQ_500014, EQ_500017, EQ_500018, EQ_500019, EQ_500023, EQ_500026, EQ_500029, EQ_500030, EQ_500031, EQ_500035, EQ_500038, EQ_500041, EQ_500042, EQ_500043, EQ_500044, EQ_500045",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:34:59.285Z",
+    "id": "bgmr48d2lbt0dk3",
+    "key": "AR_500004",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:34:59.285Z"
+  },
+  {
+    "array": "EQ_500058, EQ_500059, EQ_500062, EQ_500063, EQ_500064, EQ_500065",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:35:23.818Z",
+    "id": "wsorsfgzbolheyw",
+    "key": "AR_500029",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:35:41.716Z"
+  },
+  {
+    "array": "EQ_500058, EQ_500059, EQ_500062, EQ_500063, EQ_500064, EQ_500065",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:36:07.546Z",
+    "id": "71q6tft5oj28e6c",
+    "key": "AR_500107",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:36:07.546Z"
+  },
+  {
+    "array": "EQ_500066, EQ_500067, EQ_500068, EQ_500069, EQ_500070, EQ_500071, EQ_500072, EQ_500075, EQ_500076",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:36:29.672Z",
+    "id": "azphvxm2kufr6ms",
+    "key": "AR_500030",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:36:29.672Z"
+  },
+  {
+    "array": "EQ_500046, EQ_500047, EQ_500050, EQ_500051, EQ_500054, EQ_500055",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:36:51.218Z",
+    "id": "pwtb0ixs5k4tm27",
+    "key": "AR_500024",
+    "name": "Gabriela Mistral - Area Seca",
+    "updated": "2024-08-22 02:36:51.218Z"
+  },
+  {
+    "array": "AR_500032, AR_500037, AR_500062",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:37:14.782Z",
+    "id": "bb7av3vquuadk19",
+    "key": "AR_500031",
+    "name": "Gabriela Mistral - Area Humeda",
+    "updated": "2024-08-22 02:37:14.782Z"
+  },
+  {
+    "array": "EQ_500180, EQ_500181, EQ_500198, EQ_500199, EQ_500200, EQ_500201",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:37:34.830Z",
+    "id": "8dr6z3f760qxyej",
+    "key": "AR_500062",
+    "name": "Gabriela Mistral - Area Humeda",
+    "updated": "2024-08-22 02:37:34.830Z"
+  },
+  {
+    "array": "AR_600001, AR_600017, AR_600060, AR_600080, AR_600125,AR_600263,AR_600271,AR_600193",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:38:10.292Z",
+    "id": "qjdhssshhs2dh9f",
+    "key": "7",
+    "name": "El Salvador",
+    "updated": "2024-11-18 18:05:48.961Z"
+  },
+  {
+    "array": "AR_600004, AR_600014 AR_600057",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:38:31.571Z",
+    "id": "ica0h350d192207",
+    "key": "AR_600001",
+    "name": "El Salvador - Area Seca",
+    "updated": "2024-08-22 02:38:31.571Z"
+  },
+  {
+    "array": "EQ_600012, EQ_600014, EQ_600015, EQ_600016, EQ_600018, EQ_600023, EQ_600024, EQ_600025, EQ_600026, EQ_600027, EQ_600028, EQ_600029, EQ_600030, EQ_600031, EQ_600033, EQ_600034, EQ_600035, EQ_600036, EQ_600037",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:38:50.936Z",
+    "id": "7f7ojhirlcscb3c",
+    "key": "AR_600004",
+    "name": "El Salvador - Area Seca",
+    "updated": "2024-08-22 02:38:50.936Z"
+  },
+  {
+    "array": "EQ_600039, EQ_600040, EQ_600041, EQ_600308",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:39:12.720Z",
+    "id": "fpdzyv30f4kfn8r",
+    "key": "AR_600014",
+    "name": "El Salvador - Area Seca",
+    "updated": "2024-08-22 02:39:12.720Z"
+  },
+  {
+    "array": "EQ_600001, EQ_600003, EQ_600004, EQ_600005",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:39:21.510Z",
+    "id": "7r0li0ilq9ap5ce",
+    "key": "AR_600057",
+    "name": "El Salvador - Area Seca",
+    "updated": "2024-08-22 02:39:33.588Z"
+  },
+  {
+    "array": "AR_600018, AR_600021, AR_600052",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:39:56.025Z",
+    "id": "wiyi3snooi9z8zv",
+    "key": "AR_600017",
+    "name": "El Salvador - Area Humeda",
+    "updated": "2024-08-22 02:39:56.025Z"
+  },
+  {
+    "array": "EQ_600101, EQ_600102, EQ_600109, EQ_600110",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:40:14.122Z",
+    "id": "1h4v0pb0nk2pb5b",
+    "key": "AR_600052",
+    "name": "El Salvador - Area Humeda",
+    "updated": "2024-08-22 02:40:14.122Z"
+  },
+  {
+    "array": "AR_600265, AR_600266",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:40:32.297Z",
+    "id": "nyz94dq15nf3u8t",
+    "key": "AR_600263",
+    "name": "El Salvador - Chancado Primario",
+    "updated": "2024-08-22 02:40:32.297Z"
+  },
+  {
+    "array": "EQ_600661,EQ_600662",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:40:51.063Z",
+    "id": "bvjoxfcqxonst96",
+    "key": "AR_600265",
+    "name": "El Salvador - Chancado Primario",
+    "updated": "2024-08-22 02:40:51.063Z"
+  },
+  {
+    "array": "EQ_600664, EQ_600667, EQ_600668, EQ_600669, EQ_600665, EQ_600666, EQ_600670, EQ_600673, EQ_600674, EQ_600675, EQ_600671, EQ_600672",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:41:11.078Z",
+    "id": "nnqgffgjwxv6l1z",
+    "key": "AR_600266",
+    "name": "El Salvador - Chancado Primario",
+    "updated": "2024-08-22 02:41:11.078Z"
+  },
+  {
+    "array": "AR_600272, AR_600277 AR_600282",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:41:29.895Z",
+    "id": "gqjv6dzrohitxd8",
+    "key": "AR_600271",
+    "name": "El Salvador - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:41:29.895Z"
+  },
+  {
+    "array": "EQ_600687, EQ_600688, EQ_600689, EQ_600690, EQ_600679, EQ_600680, EQ_600681, EQ_600682, EQ_600683, EQ_600684, EQ_600685, EQ_600686, EQ_600691, EQ_600692, EQ_600693, EQ_600694",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:41:50.491Z",
+    "id": "ny21cmn8bm8nafd",
+    "key": "AR_600272",
+    "name": "El Salvador - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:41:50.491Z"
+  },
+  {
+    "array": "EQ_600703, EQ_600704, EQ_600705, EQ_600706, EQ_600695, EQ_600696, EQ_600697, EQ_600698, EQ_600699, EQ_600700, EQ_600701, EQ_600702, EQ_600707, EQ_600708, EQ_600709, EQ_600710",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:42:13.983Z",
+    "id": "d9ijpoqvdxdoe4l",
+    "key": "AR_600277",
+    "name": "El Salvador - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:42:13.983Z"
+  },
+  {
+    "array": "EQ_600719, EQ_600720, EQ_600721, EQ_600722, EQ_600711, EQ_600712, EQ_600713, EQ_600714, EQ_600715, EQ_600716, EQ_600717, EQ_600718, EQ_600723, EQ_600724, EQ_600725, EQ_600726",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:42:36.884Z",
+    "id": "imwctqb31duruxl",
+    "key": "AR_600282",
+    "name": "El Salvador - Chancado Secundario-Terciario",
+    "updated": "2024-08-22 02:42:36.884Z"
+  },
+  {
+    "array": "AR_600061, AR_600065, AR_600069, AR_600073, AR_600077",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:43:07.627Z",
+    "id": "xwt58amechbidsl",
+    "key": "AR_600060",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:43:07.627Z"
+  },
+  {
+    "array": "EQ_600115, EQ_600116, EQ_600122, EQ_600123",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:43:27.868Z",
+    "id": "xmjqbkxf9ch3kmh",
+    "key": "AR_600061",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:43:27.868Z"
+  },
+  {
+    "array": "EQ_600128, EQ_600129, EQ_600135, EQ_600136",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:43:47.736Z",
+    "id": "qxq9sedsrlvb82e",
+    "key": "AR_600065",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:43:47.736Z"
+  },
+  {
+    "array": "EQ_600141, EQ_600142, EQ_600148, EQ_600149",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:44:10.786Z",
+    "id": "obtv0g32hdruq11",
+    "key": "AR_600069",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:44:10.786Z"
+  },
+  {
+    "array": "EQ_600154, EQ_600155, EQ_600161, EQ_600162",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:44:32.893Z",
+    "id": "xd9t4n68o6uio46",
+    "key": "AR_600073",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:44:32.893Z"
+  },
+  {
+    "array": "EQ_600165, EQ_600166, EQ_600171",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:44:51.384Z",
+    "id": "k2flzd482imbioq",
+    "key": "AR_600077",
+    "name": "El Salvador - Molienda Primaria",
+    "updated": "2024-08-22 02:44:56.671Z"
+  },
+  {
+    "array": "AR_600096",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:45:12.765Z",
+    "id": "i0yf1tl0nd4ndzm",
+    "key": "AR_600080",
+    "name": "El Salvador - Flotación",
+    "updated": "2024-08-22 02:45:12.765Z"
+  },
+  {
+    "array": "EQ_600249, EQ_600250, EQ_600254, EQ_600255, EQ_600262",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:45:31.948Z",
+    "id": "4ui0gdvgga4z0s1",
+    "key": "AR_600096",
+    "name": "El Salvador - Flotación",
+    "updated": "2024-08-22 02:45:31.948Z"
+  },
+  {
+    "array": "EQ_600326",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:45:44.423Z",
+    "id": "c9hrksjhhrqknco",
+    "key": "AR_600125",
+    "name": "El Salvador - Planta de Filtro",
+    "updated": "2024-08-22 02:45:49.082Z"
+  },
+  {
+    "array": "AR_700002, AR_700089, AR_700121, AR_700140, AR_700184, AR_700236, AR_700260, AR_700313, AR_700357",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:46:57.601Z",
+    "id": "ufr6zjzjtudizka",
+    "key": "8",
+    "name": "El Teniente",
+    "updated": "2024-08-22 02:46:57.601Z"
+  },
+  {
+    "array": "EQ_700531",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:47:12.594Z",
+    "id": "7brtm3ivc01zcfn",
+    "key": "AR_700184",
+    "name": "El Teniente",
+    "updated": "2024-08-22 02:47:12.594Z"
+  },
+  {
+    "array": "AR_700003, AR_700056",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:47:32.880Z",
+    "id": "vwoyqy62peva28w",
+    "key": "AR_700002",
+    "name": "El Teniente - Molienda",
+    "updated": "2024-08-22 02:47:32.880Z"
+  },
+  {
+    "array": "EQ_700001, EQ_700002, EQ_700003, EQ_700004, EQ_700005, EQ_700006, EQ_700007, EQ_700008, EQ_700009, EQ_700010, EQ_700011, EQ_700012, EQ_700013, EQ_700014, EQ_700015, EQ_700016, EQ_700017, EQ_700018, EQ_700022, EQ_700026, EQ_700030, EQ_700035, EQ_700036, EQ_700039, EQ_700041, EQ_700042, EQ_700043, EQ_700046, EQ_700048, EQ_700049, EQ_700050, EQ_700051, EQ_700052, EQ_700053, EQ_700054, EQ_700055, EQ_700056, EQ_700057, EQ_700059, EQ_700060, EQ_700063, EQ_700064, EQ_700067, EQ_700068, EQ_700071, EQ_700072, EQ_700074, EQ_700075, EQ_700076, EQ_700077, EQ_700078, EQ_700079, EQ_700080, EQ_700081, EQ_700083, EQ_700085, EQ_700087, EQ_700089, EQ_700096, EQ_700097, EQ_700103, EQ_700108, EQ_700125",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:48:06.790Z",
+    "id": "ik2h660glo5iuyw",
+    "key": "AR_700003",
+    "name": "El Teniente - Molienda",
+    "updated": "2024-08-22 02:48:06.790Z"
+  },
+  {
+    "array": "EQ_700119, EQ_700120, EQ_700126, EQ_700127, EQ_700128, EQ_700129, EQ_700130, EQ_700134, EQ_700135, EQ_700136, EQ_700137, EQ_700138, EQ_700142, EQ_700143, EQ_700144, EQ_700145, EQ_700146, EQ_700150, EQ_700151, EQ_700152, EQ_700153, EQ_700154, EQ_700158, EQ_700159, EQ_700160, EQ_700161, EQ_700162, EQ_700166, EQ_700167, EQ_700168, EQ_700169, EQ_700170, EQ_700174, EQ_700175, EQ_700176, EQ_700177, EQ_700178, EQ_700182, EQ_700183, EQ_700184, EQ_700185, EQ_700186, EQ_700190, EQ_700191, EQ_700192, EQ_700193, EQ_700194, EQ_700198, EQ_700199, EQ_700200, EQ_700201, EQ_700202, EQ_700206, EQ_700207, EQ_700208, EQ_700209, EQ_700210, EQ_700214, EQ_700215, EQ_700216, EQ_700217, EQ_700218",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:48:33.383Z",
+    "id": "gy9rzxn3c0fznpc",
+    "key": "AR_700056",
+    "name": "El Teniente - Molienda",
+    "updated": "2024-08-22 02:48:33.383Z"
+  },
+  {
+    "array": "AR_700091, AR_700119,EQ_700269,EQ_700270",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:48:57.741Z",
+    "id": "j1crul1osjfznlg",
+    "key": "AR_700089",
+    "name": "El Teniente - Filtro Y Secado",
+    "updated": "2024-08-22 02:48:57.741Z"
+  },
+  {
+    "array": "EQ_700229, EQ_700230, EQ_700231, EQ_700232, EQ_700235, EQ_700236, EQ_700237, EQ_700238, EQ_700239, EQ_700240, EQ_700244, EQ_700245, EQ_700246, EQ_700249, EQ_700250, EQ_700251, EQ_700252, EQ_700253, EQ_700254, EQ_700255, EQ_700256",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:49:17.977Z",
+    "id": "xypniy9xbaww56f",
+    "key": "AR_700091",
+    "name": "El Teniente - Filtro Y Secado",
+    "updated": "2024-08-22 02:49:17.977Z"
+  },
+  {
+    "array": "EQ_700272, EQ_700273, EQ_700274, EQ_700276, EQ_700277, EQ_700278",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:49:40.136Z",
+    "id": "qs7pvn6vll92qus",
+    "key": "AR_700119",
+    "name": "El Teniente - Filtro Y Secado",
+    "updated": "2024-08-22 02:49:40.136Z"
+  },
+  {
+    "array": "AR_700130",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:49:54.390Z",
+    "id": "ih7fyrug2rb0tq5",
+    "key": "AR_700121",
+    "name": "El Teniente - Flotacion Sag",
+    "updated": "2024-08-22 02:49:54.390Z"
+  },
+  {
+    "array": "EQ_700331,EQ_700336,EQ_700341",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:50:14.736Z",
+    "id": "r94225jec0mq19k",
+    "key": "AR_700130",
+    "name": "El Teniente - Flotacion Sag",
+    "updated": "2024-08-22 02:50:14.736Z"
+  },
+  {
+    "array": "AR_700165",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:50:29.481Z",
+    "id": "r1iokgz61wpe9pb",
+    "key": "AR_700140",
+    "name": "El Teniente - Flotacion Convencional",
+    "updated": "2024-08-22 02:50:29.481Z"
+  },
+  {
+    "array": "EQ_700406,EQ_700412",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:50:43.985Z",
+    "id": "xmimxt0zqat8o7e",
+    "key": "AR_700165",
+    "name": "El Teniente - Flotacion Convencional",
+    "updated": "2024-08-22 02:50:43.985Z"
+  },
+  {
+    "array": "AR_700237, AR_700259",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:51:00.590Z",
+    "id": "zpl9j5je8ryeesa",
+    "key": "AR_700236",
+    "name": "El Teniente - Chancado Sewell",
+    "updated": "2024-08-22 02:51:00.590Z"
+  },
+  {
+    "array": "EQ_700555, EQ_700557, EQ_700560, EQ_700562, EQ_700565, EQ_700566, EQ_700567, EQ_700568, EQ_700569, EQ_700570, EQ_700571, EQ_700574, EQ_700575, EQ_700576, EQ_700577, EQ_700578, EQ_700579, EQ_700581, EQ_700582, EQ_700583, EQ_700584, EQ_700587, EQ_700588, EQ_700590, EQ_700591, EQ_700592, EQ_700593, EQ_700594, EQ_700595, EQ_700596, EQ_700597, EQ_700598, EQ_700599",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:51:30.878Z",
+    "id": "p7waqon1zsdunw0",
+    "key": "AR_700237",
+    "name": "El Teniente - Chancado Sewell",
+    "updated": "2024-08-22 02:51:30.878Z"
+  },
+  {
+    "array": "EQ_700600, EQ_700601, EQ_700602",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:51:49.308Z",
+    "id": "req06m4iu2bwmzo",
+    "key": "AR_700259",
+    "name": "El Teniente - Chancado Sewell",
+    "updated": "2024-08-22 02:51:49.308Z"
+  },
+  {
+    "array": "AR_700261, AR_700284",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:52:06.459Z",
+    "id": "721ncbpzpoxmnxr",
+    "key": "AR_700260",
+    "name": "El Teniente - Molienda Sewell",
+    "updated": "2024-08-22 02:52:06.459Z"
+  },
+  {
+    "array": "EQ_700603, EQ_700604, EQ_700605, EQ_700606, EQ_700607, EQ_700608, EQ_700609, EQ_700610, EQ_700611, EQ_700612, EQ_700613, EQ_700614, EQ_700615, EQ_700616, EQ_700617, EQ_700618, EQ_700619, EQ_700620, EQ_700621, EQ_700622, EQ_700623, EQ_700624, EQ_700625, EQ_700626, EQ_700627, EQ_700628, EQ_700629, EQ_700630, EQ_700631, EQ_700632, EQ_700633, EQ_700634, EQ_700635, EQ_700636, EQ_700637, EQ_700638, EQ_700639, EQ_700640, EQ_700641, EQ_700642, EQ_700643, EQ_700644, EQ_700645, EQ_700646",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:52:31.073Z",
+    "id": "3bkl4481w4b8arx",
+    "key": "AR_700261",
+    "name": "El Teniente - Molienda Sewell",
+    "updated": "2024-08-22 02:52:31.073Z"
+  },
+  {
+    "array": "EQ_700648, EQ_700649, EQ_700651, EQ_700652, EQ_700654, EQ_700655, EQ_700657, EQ_700658, EQ_700660, EQ_700661, EQ_700663, EQ_700664, EQ_700666, EQ_700667, EQ_700669, EQ_700670, EQ_700672, EQ_700673, EQ_700675, EQ_700676, EQ_700678, EQ_700679, EQ_700681, EQ_700682, EQ_700684, EQ_700685, EQ_700687, EQ_700688",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:52:59.329Z",
+    "id": "ufcd2ds2045wryv",
+    "key": "AR_700284",
+    "name": "El Teniente - Molienda Sewell",
+    "updated": "2024-08-22 02:52:59.329Z"
+  },
+  {
+    "array": "AR_700314, AR_700329",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:53:17.586Z",
+    "id": "5931cwxrfpwt2zo",
+    "key": "AR_700313",
+    "name": "El Teniente - CH SEC TER",
+    "updated": "2024-08-22 02:53:17.586Z"
+  },
+  {
+    "array": "EQ_700701, EQ_700702, EQ_700703, EQ_700705, EQ_700707, EQ_700708, EQ_700710, EQ_700711, EQ_700712, EQ_700713, EQ_700722, EQ_700723, EQ_700724, EQ_700727, EQ_700728, EQ_700729, EQ_700738, EQ_700739, EQ_700740, EQ_700743, EQ_700744, EQ_700745, EQ_700746, EQ_700747, EQ_700748, EQ_700749, EQ_700750",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:53:40.299Z",
+    "id": "y6ne2fvhe8eklqd",
+    "key": "AR_700314",
+    "name": "El Teniente - CH SEC TER",
+    "updated": "2024-08-22 02:53:40.299Z"
+  },
+  {
+    "array": "EQ_700768, EQ_700769, EQ_700779, EQ_700780, EQ_700783, EQ_700784, EQ_700786, EQ_700787, EQ_700789, EQ_700790, EQ_700792, EQ_700793, EQ_700795, EQ_700796, EQ_700798, EQ_700799, EQ_700801, EQ_700802, EQ_700804, EQ_700805, EQ_700806, EQ_700867, EQ_700868, EQ_700869, EQ_700870, EQ_700872, EQ_700873",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:54:03.507Z",
+    "id": "53asiepri1wco1e",
+    "key": "AR_700329",
+    "name": "El Teniente - CH SEC TER",
+    "updated": "2024-08-22 02:54:03.507Z"
+  },
+  {
+    "array": "AR_700358, AR_700375, AR_700376",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:54:25.029Z",
+    "id": "jwxdoneau41tefz",
+    "key": "AR_700357",
+    "name": "El Teniente - Chancado Primario",
+    "updated": "2024-08-22 02:54:25.029Z"
+  },
+  {
+    "array": "EQ_700808, EQ_700809, EQ_700811, EQ_700812, EQ_700813, EQ_700815, EQ_700816, EQ_700819, EQ_700820, EQ_700823, EQ_700824, EQ_700826, EQ_700827, EQ_700828, EQ_700830, EQ_700831, EQ_700834, EQ_700835",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:54:45.407Z",
+    "id": "erkdh21z4r3hnmc",
+    "key": "AR_700358",
+    "name": "El Teniente - Chancado Primario",
+    "updated": "2024-08-22 02:54:45.407Z"
+  },
+  {
+    "array": "EQ_700837, EQ_700839, EQ_700841",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:55:04.552Z",
+    "id": "627rrs2mg4m4uda",
+    "key": "AR_700375",
+    "name": "El Teniente - Chancado Primario",
+    "updated": "2024-08-22 02:55:04.552Z"
+  },
+  {
+    "array": "EQ_700843, EQ_700844, EQ_700845, EQ_700847, EQ_700848, EQ_700850, EQ_700853, EQ_700855, EQ_700858, EQ_700860, EQ_700862, EQ_700863, EQ_700865",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:55:29.564Z",
+    "id": "tvyaao4hc4ywhof",
+    "key": "AR_700376",
+    "name": "El Teniente - Chancado Primario",
+    "updated": "2024-08-22 02:55:29.564Z"
+  },
+  {
+    "array": "AR_800001, AR_800072, AR_800132, AR_800199",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:55:55.213Z",
+    "id": "0uiiq4sq0gjrxsq",
+    "key": "9",
+    "name": "Andina",
+    "updated": "2024-08-22 02:55:55.213Z"
+  },
+  {
+    "array": "AR_800002, AR_800005",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:56:11.777Z",
+    "id": "v4t69zn748dmd36",
+    "key": "AR_800001",
+    "name": "Andina - Traspaso",
+    "updated": "2024-08-22 02:56:11.777Z"
+  },
+  {
+    "array": "EQ_800001, EQ_800005, EQ_800006, EQ_800007",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:57:53.655Z",
+    "id": "8ljedci7k3mlpci",
+    "key": "AR_800002",
+    "name": "Andina - Traspaso",
+    "updated": "2024-08-22 02:57:53.655Z"
+  },
+  {
+    "array": "EQ_800009, EQ_800010, EQ_800012, EQ_800013, EQ_800015, EQ_800016, EQ_800017, EQ_800019, EQ_800020, EQ_800021",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:58:14.955Z",
+    "id": "899xol6tmjcuvxp",
+    "key": "AR_800005",
+    "name": "Andina - Traspaso",
+    "updated": "2024-08-22 02:58:14.955Z"
+  },
+  {
+    "array": "AR_800081, AR_800089 AR_800125",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:58:38.353Z",
+    "id": "j18h7oe2bq3gwzp",
+    "key": "AR_800072",
+    "name": "Andina - PMFC",
+    "updated": "2024-08-22 02:58:38.353Z"
+  },
+  {
+    "array": "EQ_800137, EQ_800138, EQ_800139, EQ_800140, EQ_800142, EQ_800147, EQ_800150, EQ_800151, EQ_800152",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:58:59.145Z",
+    "id": "cj79v3rm9hpwyo5",
+    "key": "AR_800081",
+    "name": "Andina - PMFC",
+    "updated": "2024-08-22 02:58:59.145Z"
+  },
+  {
+    "array": "EQ_800217",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:59:13.873Z",
+    "id": "lq573vbda7krdgd",
+    "key": "AR_800089",
+    "name": "Andina - PMFC",
+    "updated": "2024-08-22 02:59:13.873Z"
+  },
+  {
+    "array": "EQ_800238",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:59:24.231Z",
+    "id": "ve9m1ki0y2sgs6s",
+    "key": "AR_800125",
+    "name": "Andina - PMFC",
+    "updated": "2024-08-22 02:59:24.231Z"
+  },
+  {
+    "array": "AR_800193",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:59:38.405Z",
+    "id": "36ol78wt77u3xkf",
+    "key": "AR_800132",
+    "name": "Andina - Flotacion",
+    "updated": "2024-08-22 02:59:38.405Z"
+  },
+  {
+    "array": "EQ_800291,EQ_800293",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 02:59:53.143Z",
+    "id": "mbohrnqm5vlncl1",
+    "key": "AR_800193",
+    "name": "Andina - Flotacion",
+    "updated": "2024-08-22 02:59:53.143Z"
+  },
+  {
+    "array": "AR_800012, AR_800043",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 03:00:11.085Z",
+    "id": "v9giveyl2ejb9zd",
+    "key": "AR_800199",
+    "name": "Andina - Molienda",
+    "updated": "2024-08-22 03:00:11.085Z"
+  },
+  {
+    "array": "EQ_800022, EQ_800027, EQ_800028, EQ_800031, EQ_800032, EQ_800033, EQ_800034, EQ_800035, EQ_800036, EQ_800037, EQ_800038, EQ_800039, EQ_800040, EQ_800041, EQ_800042, EQ_800052, EQ_800058, EQ_800059, EQ_800063, EQ_800064",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 03:00:42.335Z",
+    "id": "snhgx9a5r9yugj8",
+    "key": "AR_800012",
+    "name": "Andina - Molienda",
+    "updated": "2024-08-22 03:00:42.335Z"
+  },
+  {
+    "array": "EQ_800070, EQ_800071, EQ_800074, EQ_800077, EQ_800080, EQ_800083, EQ_800084, EQ_800087, EQ_800090, EQ_800093, EQ_800097, EQ_800098, EQ_800101, EQ_800104, EQ_800107, EQ_800110, EQ_800112, EQ_800114, EQ_800115, EQ_800116, EQ_800117, EQ_800119",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-08-22 03:01:13.163Z",
+    "id": "0n98ogqdiaq4i3l",
+    "key": "AR_800043",
+    "name": "Andina - Molienda",
+    "updated": "2024-08-22 03:01:13.163Z"
+  },
+  {
+    "array": "EQ_300175,EQ_300176,EQ_300177,EQ_300198",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-08 22:05:26.389Z",
+    "id": "atnojxd8ttd7y81",
+    "key": "AR_300095",
+    "name": "Ministro Hales - Tostacion",
+    "updated": "2024-10-15 05:42:39.824Z"
+  },
+  {
+    "array": "EQ_600518,EQ_600519",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:24:35.878Z",
+    "id": "1nv2gt63brl4wzh",
+    "key": "AR_600193",
+    "name": "El Salvador - Sistema Inyección",
+    "updated": "2024-10-15 05:24:35.878Z"
+  },
+  {
+    "array": "EQ_600520",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:24:54.668Z",
+    "id": "gb10zncy1fiuaht",
+    "key": "EQ_600520",
+    "name": "El Salvador - Convertidor Teniente 5",
+    "updated": "2024-10-15 05:24:54.668Z"
+  },
+  {
+    "array": "AR_600193,EQ_600520",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:27:53.636Z",
+    "id": "2gozb7q55cd9c1i",
+    "key": "AR_600192",
+    "name": "El Salvador - Fusión",
+    "updated": "2024-10-15 05:28:33.567Z"
+  },
+  {
+    "array": "EQ_300178,EQ_300179,EQ_300180,EQ_300181,EQ_300182,EQ_300183,EQ_300184,EQ_300185",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:39:57.609Z",
+    "id": "vqq7wxqj8mc98x5",
+    "key": "AR_300096",
+    "name": "Ministro Hales - Ciclones Linea 1",
+    "updated": "2024-10-15 05:39:57.609Z"
+  },
+  {
+    "array": "EQ_300186,EQ_300187,EQ_300188,EQ_300189,EQ_300190,EQ_300191,EQ_300192,EQ_300193",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:40:31.215Z",
+    "id": "n3wou2ppe9gaf17",
+    "key": "AR_300097",
+    "name": "Ministro Hales - Ciclones Linea 2",
+    "updated": "2024-10-15 05:40:31.215Z"
+  },
+  {
+    "array": "EQ_300194,EQ_300195",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:40:51.729Z",
+    "id": "ftpgieb594czw0b",
+    "key": "AR_300098",
+    "name": "Ministro Hales - Linea 3",
+    "updated": "2024-10-15 05:40:51.729Z"
+  },
+  {
+    "array": "EQ_300196,EQ_300197",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:41:13.323Z",
+    "id": "4534iufcougycss",
+    "key": "AR_300099",
+    "name": "Ministro Hales - Linea 4",
+    "updated": "2024-10-15 05:41:13.323Z"
+  },
+  {
+    "array": "AR_200479,AR_200480,AR_200476",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:53:08.092Z",
+    "id": "i1hh8s7x183uj7b",
+    "key": "AR_200471",
+    "name": "Chuquicamata - Fusión Horno Flash",
+    "updated": "2024-10-15 05:53:08.092Z"
+  },
+  {
+    "array": "EQ_200977,EQ_200982,EQ_200992",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:56:28.806Z",
+    "id": "rdimw934m67h1wn",
+    "key": "AR_200479",
+    "name": "Chuquicamata - Horno",
+    "updated": "2024-10-15 05:56:28.806Z"
+  },
+  {
+    "array": "EQ_200995,EQ_200996",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:57:11.429Z",
+    "id": "5jrtmh7ogp5wj8r",
+    "key": "AR_200481",
+    "name": "Chuquicamata - Bbas Circulación Caldera",
+    "updated": "2024-10-15 05:57:11.429Z"
+  },
+  {
+    "array": "EQ_200997,EQ_200998",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:57:31.590Z",
+    "id": "9oowq8zfkgbxb4h",
+    "key": "AR_200482",
+    "name": "Chuquicamata - Bbas Alim. Caldera",
+    "updated": "2024-10-15 05:57:31.590Z"
+  },
+  {
+    "array": "AR_200473",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:57:53.069Z",
+    "id": "xnzjvpvc1jkubra",
+    "key": "AR_200472",
+    "name": "Chuquicamata - Línea 1-2 y Tolva",
+    "updated": "2024-10-15 06:42:36.112Z"
+  },
+  {
+    "array": "AR_200474,AR_200475",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:58:21.979Z",
+    "id": "ve833r8ypur4nmp",
+    "key": "AR_200473",
+    "name": "Chuquicamata - Línea 1 y 2",
+    "updated": "2024-10-15 05:58:21.979Z"
+  },
+  {
+    "array": "AR_200477,AR_200478",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 05:58:45.258Z",
+    "id": "aav5yie481uht0n",
+    "key": "AR_200476",
+    "name": "Chuquicamata - Alimentación Air Slide",
+    "updated": "2024-10-15 05:58:45.258Z"
+  },
+  {
+    "array": "EQ_200993,EQ_200994",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:28:45.835Z",
+    "id": "rfvk0wuxhwk6v3o",
+    "key": "AR_200480",
+    "name": "Chuquicamata - Caldera",
+    "updated": "2024-10-15 06:28:45.835Z"
+  },
+  {
+    "array": "AR_200474",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:57:23.689Z",
+    "id": "gu37nramd3yzmit",
+    "key": "AR_200474",
+    "name": "Chuquicamata - Línea 1",
+    "updated": "2024-10-15 06:57:23.689Z"
+  },
+  {
+    "array": "AR_200475",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:57:34.976Z",
+    "id": "8eifozq6bq47kmt",
+    "key": "AR_200475",
+    "name": "Chuquicamata - Línea 2",
+    "updated": "2024-10-15 06:57:34.976Z"
+  },
+  {
+    "array": "AR_700402,AR_700404",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:59:00.903Z",
+    "id": "m3pmd3d91n4vnun",
+    "key": "AR_700502",
+    "name": "El Teniente - FUSIÓN",
+    "updated": "2024-10-15 06:59:00.903Z"
+  },
+  {
+    "array": "EQ_700893,EQ_700898,EQ_700899,EQ_700900,EQ_700901,EQ_701293",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:59:37.889Z",
+    "id": "4z71x6bqotuwl5k",
+    "key": "AR_700402",
+    "name": "El Teniente - CONVERTIDOR TENIENTE 1",
+    "updated": "2024-10-15 07:00:01.287Z"
+  },
+  {
+    "array": "EQ_700894,EQ_700895,EQ_700896,EQ_700897",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 06:59:58.178Z",
+    "id": "00kusq5y5669kym",
+    "key": "AR_700403",
+    "name": "El Teniente - Vasos CT1",
+    "updated": "2024-10-15 06:59:58.178Z"
+  },
+  {
+    "array": "EQ_700902,EQ_700907,EQ_700908,EQ_700909,EQ_700910,EQ_701294",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 07:00:21.206Z",
+    "id": "luvdyn0boqjfx65",
+    "key": "AR_700404",
+    "name": "El Teniente - CONVERTIDOR TENIENTE 2",
+    "updated": "2024-10-15 07:00:21.206Z"
+  },
+  {
+    "array": "EQ_700903,EQ_700904,EQ_700905,EQ_700906",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-10-15 07:00:43.099Z",
+    "id": "wy7qt9tlxvta75y",
+    "key": "AR_700405",
+    "name": "El Teniente - Vasos CT2",
+    "updated": "2024-10-15 07:00:43.099Z"
+  },
+  {
+    "array": "AR_600021",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 18:56:03.105Z",
+    "id": "spxq37qnyjtgdra",
+    "key": "AR_600021",
+    "name": "SX",
+    "updated": "2024-11-13 18:56:03.105Z"
+  },
+  {
+    "array": "AR_600018",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 18:57:03.003Z",
+    "id": "t8fqic23hvf1dod",
+    "key": "AR_600018",
+    "name": "LX",
+    "updated": "2024-11-13 18:57:03.003Z"
+  },
+  {
+    "array": "AR_200477",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:10:46.150Z",
+    "id": "08z4rp7of3wgcb8",
+    "key": "AR_200477",
+    "name": "Alim. Air Slide 1",
+    "updated": "2024-11-13 19:10:46.150Z"
+  },
+  {
+    "array": "AR_200478",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:11:05.812Z",
+    "id": "0herpkodac8ck7f",
+    "key": "AR_200478",
+    "name": "Alim. Air Slide 2",
+    "updated": "2024-11-13 19:11:05.812Z"
+  },
+  {
+    "array": "AR_400032",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:16:17.538Z",
+    "id": "tgk74wsdmxlnne1",
+    "key": "AR_400032",
+    "name": "Global SX",
+    "updated": "2024-11-13 19:16:17.538Z"
+  },
+  {
+    "array": "AR_100020",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:21:40.978Z",
+    "id": "qjavo2h4t5tedzb",
+    "key": "AR_100020",
+    "name": "LX",
+    "updated": "2024-11-13 19:21:40.978Z"
+  },
+  {
+    "array": "AR_100040",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:22:16.587Z",
+    "id": "j4n7uid3829tahc",
+    "key": "AR_100040",
+    "name": "SX",
+    "updated": "2024-11-13 19:22:16.587Z"
+  },
+  {
+    "array": "AR_100091",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:23:14.726Z",
+    "id": "yt560j686rtcqey",
+    "key": "AR_100091",
+    "name": "SBL",
+    "updated": "2024-11-13 19:23:14.726Z"
+  },
+  {
+    "array": "AR_100106",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:23:59.359Z",
+    "id": "derdqzxyu0u690b",
+    "key": "AR_100106",
+    "name": "Global SX SBL",
+    "updated": "2024-11-13 19:23:59.359Z"
+  },
+  {
+    "array": "AR_200396",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:25:51.351Z",
+    "id": "zs9ycxx2hhi4doa",
+    "key": "AR_200396",
+    "name": "Correas Auxiliares",
+    "updated": "2024-11-13 19:25:51.351Z"
+  },
+  {
+    "array": "AR_200113",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:27:17.327Z",
+    "id": "8hp9kkidj10xrfd",
+    "key": "AR_200113",
+    "name": "Flotacion primaria A-0",
+    "updated": "2024-11-13 19:27:17.327Z"
+  },
+  {
+    "array": "AR_200133",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:27:58.234Z",
+    "id": "lppv7silrjkbis0",
+    "key": "AR_200133",
+    "name": "Flotacion A1-A2",
+    "updated": "2024-11-13 19:27:58.234Z"
+  },
+  {
+    "array": "AR_500032",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:28:51.250Z",
+    "id": "47w9w81m9xev026",
+    "key": "AR_500032",
+    "name": "Global Pilas",
+    "updated": "2024-11-13 19:28:51.250Z"
+  },
+  {
+    "array": "AR_500037",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:29:02.532Z",
+    "id": "iqlyxkc8619ztry",
+    "key": "AR_500037",
+    "name": "Global SX",
+    "updated": "2024-11-13 19:29:02.532Z"
+  },
+  {
+    "array": "AR_200180",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:29:47.302Z",
+    "id": "cir5g50si6uu282",
+    "key": "AR_200180",
+    "name": "Flotacion Limpieza",
+    "updated": "2024-11-13 19:29:47.302Z"
+  },
+  {
+    "array": "AR_300020",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:34:18.206Z",
+    "id": "y138mwitiwb9gft",
+    "key": "AR_300020",
+    "name": "Flotación Rougher",
+    "updated": "2024-11-13 19:34:18.206Z"
+  },
+  {
+    "array": "AR_300028",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:34:45.996Z",
+    "id": "ubzy9o2uj2n0xby",
+    "key": "AR_300028",
+    "name": "Flotación Primera Limpieza y Primer Barrido",
+    "updated": "2024-11-13 19:34:45.996Z"
+  },
+  {
+    "array": "AR_300030",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:35:02.622Z",
+    "id": "hojb2nmk7srkj6f",
+    "key": "AR_300030",
+    "name": "Flotación Segundo Barrido",
+    "updated": "2024-11-13 19:35:02.622Z"
+  },
+  {
+    "array": "AR_300033",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:35:18.725Z",
+    "id": "uhj6lbou4x01xvq",
+    "key": "AR_300033",
+    "name": "Flotación Segunda Limpieza",
+    "updated": "2024-11-13 19:35:18.725Z"
+  },
+  {
+    "array": "AR_300048",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:35:43.167Z",
+    "id": "9q78rm8mzggob3k",
+    "key": "AR_300048",
+    "name": "Relaves",
+    "updated": "2024-11-13 19:35:43.167Z"
+  },
+  {
+    "array": "AR_300060",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 19:35:56.932Z",
+    "id": "hif6mnykw78lr96",
+    "key": "AR_300060",
+    "name": "Planta de CAL",
+    "updated": "2024-11-13 19:35:56.932Z"
+  },
+  {
+    "array": "AR_400024",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 20:58:45.229Z",
+    "id": "e9uf4syw8140tj1",
+    "key": "AR_400024",
+    "name": "Rodomiro Tomic-Global Pilas",
+    "updated": "2024-11-13 20:59:10.884Z"
+  },
+  {
+    "array": "AR_100017",
+    "collectionId": "ymorsemjqgadpqs",
+    "collectionName": "AreaEquipment",
+    "created": "2024-11-13 21:06:10.410Z",
+    "id": "1h6mbckenu2bbd6",
+    "key": "AR_100017",
+    "name": "Alim-Acido",
+    "updated": "2024-11-13 21:06:49.389Z"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "outDir": "./dist/out-tsc",
+    "sourceMap": true,
+    "declaration": false,
+    "downlevelIteration": true,
+    "experimentalDecorators": true,
+    "module": "es2020",
+    "moduleResolution": "node",
+    "importHelpers": true,
+    "target": "ES2022",
+    "typeRoots": [
+      "node_modules/@types"
+    ],
+    "lib": [
+      "es2018",
+      "dom"
+    ],
+    "paths": {
+      "@fuse": [
+        "@fuse/"
+      ]
+    },
+    "useDefineForClassFields": false,
+    "resolveJsonModule": true,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true
+  },
+  "angularCompilerOptions": {
+    "fullTemplateTypeCheck": true,
+    "strictInjectionParameters": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": [
+    "src/@fuse/components/confirm-dialog-documents/*",
+    "src/app/fake-db/*",
+    "node_modules",
+    "**/*.spec.ts",
+    "**/*.mock.ts",
+    "**/fake-db/**/*",
+    "**/layout/**/*",
+    "**/*.unused.ts",
+    "**/environments/environment.hmr.ts"
+  ]
+}

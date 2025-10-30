@@ -1,0 +1,66 @@
+<div class="division-maps">
+  <div class="division-card-container">
+    @for (division of divisions; track division) {
+      <div (click)="selectDivision(division.code)" class="division-card">
+        {{ division.title }}
+        <img [class.selected]="division.code === selectedDivision" [src]="division.image" alt="division.title" />
+      </div>
+    }
+  </div>
+  <app-chile-map (selectDivisionEvent)="selectDivision($event)" [division]="selectedDivision"></app-chile-map>
+  <div class="global-charts">
+    <div class="date-header">Acumulado mes | hasta el {{ getFullDateFromYesterday() }}</div>
+    @for (operation of globalCharts; track operation) {
+      <div class="global-chart-card">
+        <div class="global-chart-card-header">
+          <div>
+            {{ operation.operation | operationName | uppercase }}
+          </div>
+          <div>
+            DIS GLOBAL CORP
+          </div>
+          <div>
+            {{ selectedDivision }}
+          </div>
+          <img [src]="icons[operation.operation]" alt="Icono" />
+          @if (!isLoading) {
+            <app-kpi-indicator symbol="%" size="small"
+            [value]="operation.globalDisponibility"></app-kpi-indicator>
+          }
+          @if (!isLoading && !!operation.selectedDisponibility) {
+            <app-kpi-indicator symbol="%" size="small"
+            [value]="operation.selectedDisponibility"></app-kpi-indicator>
+          } @else {
+            <span>-</span>
+          }
+          <ng-template #noRatio>
+            <span>-</span>
+          </ng-template>
+        </div>
+        <div class="chart-container">
+          <ng-container>
+            @if (!isLoading) {
+              <app-global-disponibility-chart [selectedChart]="selectedDivision"
+              [chartSeries]="operation.chartSeries"></app-global-disponibility-chart>
+            } @else {
+              <mat-progress-bar mode="indeterminate"></mat-progress-bar>
+            }
+          </ng-container>
+          <div class="legend">
+            <span class="ponderacion">
+              Ponderación:
+            </span>
+            @for (division of operation.divisions; track division) {
+              <span class="ratio">
+            <span [class]="(selectedDivision === division.division
+              ? division.division : '') + ' dot'"></span>
+                {{ division.division }}:
+                {{ division.code | divisionRatio: operation.operation | percentage }}
+              </span>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
